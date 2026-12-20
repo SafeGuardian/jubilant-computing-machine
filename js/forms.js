@@ -99,8 +99,13 @@ async function sendJson(url, data) {
 }
 
 function formatRussianPhone(rawValue) {
-    let digits = rawValue.replace(/\D/g, "");
+    const trimmed = (rawValue || "").trim();
+    let digits = trimmed.replace(/\D/g, "");
     if (!digits) return "";
+
+    if ((trimmed.startsWith("+") && !digits.startsWith("7")) || (digits.length > 10 && !digits.startsWith("7") && !digits.startsWith("8"))) {
+        return "+" + digits.slice(0, 15);
+    }
 
     if (digits.startsWith("8")) {
         digits = "7" + digits.slice(1);
@@ -121,7 +126,11 @@ function formatRussianPhone(rawValue) {
 }
 
 function isValidRussianPhone(value) {
-    const digits = (value || "").replace(/\D/g, "");
+    const trimmed = (value || "").trim();
+    const digits = trimmed.replace(/\D/g, "");
+    if (trimmed.startsWith("+") && !digits.startsWith("7")) {
+        return digits.length >= 10 && digits.length <= 15;
+    }
     return digits.length === 11 && (digits.startsWith("7") || digits.startsWith("8"));
 }
 
