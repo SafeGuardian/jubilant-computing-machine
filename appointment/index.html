@@ -2,119 +2,96 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Запись в LuxAutoSpa | Детейлинг в Москве</title>
-    <meta name="description" content="Запишитесь в LuxAutoSpa через удобную форму, WhatsApp, Telegram или по телефону. Выберите услугу, дату и удобное время.">
-    <meta name="theme-color" content="#101113">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Запись в LuxAutoSpa">
-    <meta property="og:description" content="Форма записи, WhatsApp, Telegram, звонок и маршрут до студии в одном месте.">
-    <meta property="og:url" content="https://luxautospa.ru/appointment/">
-    <meta property="og:image" content="https://luxautospa.ru/assets/images/gallery/1.png">
-    <link rel="preload" href="/assets/vendor/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <link rel="preload" href="/assets/vendor/fontawesome/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript>
-        <link rel="stylesheet" href="/assets/vendor/fonts/fonts.css">
-        <link rel="stylesheet" href="/assets/vendor/fontawesome/css/all.min.css">
-    </noscript>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <script src="/js/ab-test.js"></script>
+    <title>Онлайн-запись в LuxAutoSpa | Детейлинг на Каширском шоссе</title>
+    <meta name="description" content="Запись на детейлинг, полировку, химчистку, керамику и реставрацию кожи в LuxAutoSpa. Выбор свободного времени онлайн или быстрый расчёт стоимости.">
+    <meta name="theme-color" content="#0e0f12">
+    <link rel="canonical" href="https://luxautospa.ru/appointment/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/vendor/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/vendor/fontawesome/css/all.min.css">
     <script>
-        window.addEventListener("load", function () {
-            window.setTimeout(function () {
-                (function (m, e, t, r, i, k, a) {
-                    m[i] = m[i] || function () {
-                        (m[i].a = m[i].a || []).push(arguments);
-                    };
-                    m[i].l = 1 * new Date();
-                    k = e.createElement(t);
-                    a = e.getElementsByTagName(t)[0];
-                    k.async = 1;
-                    k.src = r;
-                    a.parentNode.insertBefore(k, a);
-                })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
-
-                ym(107214723, "init", {
-                    clickmap: true,
-                    trackLinks: true,
-                    accurateTrackBounce: true
-                });
-            }, 1);
+        (function (m, e, t, r, i, k, a) {
+            m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+            m[i].l = 1 * new Date();
+            for (var j = 0; j < document.scripts.length; j++) {
+                if (document.scripts[j].src === r) { return; }
+            }
+            k = e.createElement(t); a = e.getElementsByTagName(t)[0];
+            k.async = 1; k.src = r; a.parentNode.insertBefore(k, a);
+        })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+        ym(107214723, "init", {
+            clickmap: true,
+            trackLinks: true,
+            accurateTrackBounce: true,
+            webvisor: true
         });
     </script>
     <style>
         :root {
-            --bg: #101113;
-            --bg-soft: #17191d;
-            --card: rgba(18, 19, 22, 0.86);
-            --card-2: rgba(255, 255, 255, 0.035);
-            --line: rgba(255, 255, 255, 0.08);
+            --bg: #0e0f12;
+            --card: rgba(23, 25, 31, 0.92);
+            --line: rgba(255, 255, 255, 0.09);
+            --line-gold: rgba(214, 166, 95, 0.34);
             --text: #f5f1e8;
-            --muted: #b8b0a2;
+            --muted: #b3aca0;
             --gold: #d6a65f;
-            --gold-strong: #f1c27a;
-            --green: #20c36a;
-            --blue: #2a9fe8;
-            --shadow: 0 24px 80px rgba(0, 0, 0, 0.34);
-            --radius-xl: 34px;
-            --radius-lg: 24px;
-            --radius-md: 18px;
+            --gold-strong: #f0c37c;
+            --green: #22b86e;
+            --tg: #26a5e4;
+            --radius-xl: 28px;
+            --radius-lg: 20px;
+            --radius-md: 14px;
+            --container: 1200px;
+            --shadow: 0 24px 64px rgba(0, 0, 0, 0.42);
         }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
-            font-family: "Manrope", sans-serif;
-            min-height: 100vh;
+            font-family: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
             background:
-                radial-gradient(circle at top left, rgba(214, 166, 95, 0.16), transparent 26%),
-                radial-gradient(circle at 88% 10%, rgba(214, 166, 95, 0.08), transparent 20%),
-                linear-gradient(180deg, #151719 0%, #101113 38%, #0b0c0f 100%);
+                radial-gradient(circle at 12% 0%, rgba(214, 166, 95, 0.14), transparent 32%),
+                linear-gradient(180deg, #13151a 0%, #0e0f12 40%, #0b0c0f 100%);
             color: var(--text);
             line-height: 1.55;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
         }
 
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
+        a { color: inherit; text-decoration: none; }
+        button, input, select, textarea { font: inherit; color: inherit; }
 
-        button,
-        input,
-        select,
-        textarea {
-            font: inherit;
+        .booking-layout > *,
+        .form-grid > *,
+        .field-group,
+        .side-card {
+            min-width: 0;
+            max-width: 100%;
         }
 
         .container {
-            width: min(1500px, calc(100% - 32px));
+            width: min(var(--container), calc(100% - 32px));
             margin: 0 auto;
-        }
-
-        .progressive-image {
-            background:
-                linear-gradient(135deg, rgba(214, 166, 95, 0.12), rgba(255, 255, 255, 0.04)),
-                #1b1d21;
-            transition: opacity 0.35s ease;
         }
 
         .site-header {
             position: sticky;
             top: 0;
             z-index: 50;
-            backdrop-filter: blur(18px);
-            background: rgba(10, 11, 13, 0.72);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            background: rgba(14, 15, 18, 0.9);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--line);
         }
 
-        .site-header .container {
-            min-height: 82px;
+        .header-row {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 16px;
+            gap: 14px;
+            min-height: 70px;
         }
 
         .brand {
@@ -124,1004 +101,514 @@
         }
 
         .brand-name {
-            font-size: 1.08rem;
+            font-size: 19px;
             font-weight: 800;
-            letter-spacing: 0.18em;
+            letter-spacing: 0.14em;
         }
 
-        .brand-name span {
-            color: var(--gold-strong);
-        }
-
-        .brand-note {
-            color: var(--muted);
-            font-size: 0.82rem;
-        }
+        .brand-name span { color: var(--gold); }
+        .brand-geo { font-size: 12px; color: var(--muted); }
 
         .header-actions {
             display: flex;
-            gap: 12px;
             align-items: center;
-            flex-wrap: wrap;
-            justify-content: flex-end;
+            gap: 10px;
         }
 
         .btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 10px;
-            min-height: 52px;
-            padding: 0 22px;
-            border: 0;
+            gap: 8px;
+            padding: 12px 20px;
             border-radius: 999px;
-            cursor: pointer;
-            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+            font-size: 14px;
             font-weight: 700;
+            border: 1px solid transparent;
+            cursor: pointer;
+            transition: transform 0.16s ease, background 0.16s ease;
+            white-space: nowrap;
         }
 
-        .btn:hover {
-            transform: translateY(-2px);
-        }
+        .btn:hover { transform: translateY(-1px); }
+        .btn:disabled { opacity: 0.7; cursor: wait; transform: none; }
 
         .btn-primary {
             background: linear-gradient(135deg, var(--gold-strong), var(--gold));
-            color: #141313;
-            box-shadow: 0 16px 36px rgba(214, 166, 95, 0.22);
+            color: #16130d;
+            box-shadow: 0 10px 28px rgba(214, 166, 95, 0.26);
         }
 
         .btn-secondary {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid var(--line);
+            background: rgba(255, 255, 255, 0.05);
+            border-color: var(--line);
             color: var(--text);
         }
 
-        .btn-whatsapp {
-            background: linear-gradient(135deg, #29d971, #1ca75d);
-            color: #fff;
-            box-shadow: 0 16px 36px rgba(31, 181, 106, 0.18);
+        .btn-tg {
+            background: rgba(38, 165, 228, 0.14);
+            border-color: rgba(38, 165, 228, 0.42);
+            color: #8ad8ff;
         }
 
-        .hero {
-            padding: 34px 0 80px;
+        .btn-wa {
+            background: rgba(34, 184, 110, 0.14);
+            border-color: rgba(34, 184, 110, 0.42);
+            color: #79eab1;
         }
 
-        .hero-shell {
-            border-radius: 40px;
-            padding: 34px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            background:
-                linear-gradient(135deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.015)),
-                rgba(12, 13, 16, 0.78);
-            box-shadow: var(--shadow);
+        .page-main {
+            padding: 28px 0 48px;
         }
 
-        .hero-grid {
+        .booking-layout {
             display: grid;
-            grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+            grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
             gap: 24px;
             align-items: start;
         }
 
-        .eyebrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            padding: 10px 16px;
-            border-radius: 999px;
-            border: 1px solid rgba(214, 166, 95, 0.26);
-            background: rgba(255, 255, 255, 0.03);
-            color: var(--gold-strong);
-            font-size: 0.92rem;
-        }
-
-        .hero-copy h1 {
-            margin-top: 18px;
-            font-family: "Cormorant Garamond", serif;
-            font-size: clamp(3rem, 7vw, 5.4rem);
-            line-height: 0.9;
-            letter-spacing: -0.045em;
-            max-width: 14ch;
-        }
-
-        .hero-copy p {
-            margin-top: 18px;
-            color: var(--muted);
-            max-width: 560px;
-            font-size: 1.06rem;
-        }
-
-        .hero-actions {
-            margin-top: 26px;
-            display: flex;
-            gap: 12px;
-            flex-wrap: wrap;
-        }
-
-        .hero-points {
-            margin-top: 30px;
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 14px;
-        }
-
-        .hero-point {
-            padding: 18px;
-            border-radius: 20px;
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            background: rgba(255, 255, 255, 0.025);
-        }
-
-        .hero-point strong {
-            display: block;
-            margin-bottom: 8px;
-            font-size: 1.45rem;
-            line-height: 1;
-            color: var(--gold-strong);
-        }
-
-        .hero-point span {
-            color: var(--muted);
-            font-size: 0.93rem;
-        }
-
         .card {
-            border-radius: var(--radius-xl);
-            border: 1px solid rgba(255, 255, 255, 0.08);
             background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-xl);
+            padding: 32px;
             box-shadow: var(--shadow);
         }
 
-        .appointment-card {
-            padding: 30px;
+        .card-gold {
+            border-color: var(--line-gold);
         }
 
-        .card-title {
-            font-family: "Cormorant Garamond", serif;
-            font-size: clamp(2.4rem, 5vw, 3.8rem);
-            line-height: 0.94;
+        h1 {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-size: clamp(32px, 3.6vw, 46px);
+            line-height: 1.05;
+            margin-bottom: 10px;
         }
 
-        .card-subtitle {
-            margin-top: 14px;
+        .lead {
             color: var(--muted);
-            font-size: 1rem;
+            font-size: 15px;
+            margin-bottom: 22px;
         }
 
-        .quick-actions {
-            margin-top: 28px;
+        .mode-switch {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            padding: 4px;
+            margin-bottom: 22px;
+        }
+
+        .mode-btn {
+            border: none;
+            background: transparent;
+            color: var(--muted);
+            padding: 11px 14px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.16s ease;
+        }
+
+        .mode-btn.is-active {
+            background: linear-gradient(135deg, var(--gold-strong), var(--gold));
+            color: #16130d;
+        }
+
+        .form-grid {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 14px;
         }
 
-        .action-button {
+        .field-group {
             display: flex;
-            align-items: center;
-            gap: 14px;
-            padding: 18px;
-            border-radius: 22px;
-            background: var(--card-2);
-            border: 1px solid var(--line);
-            transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+            flex-direction: column;
+            gap: 6px;
         }
 
-        .action-button:hover {
-            transform: translateY(-2px);
-            border-color: rgba(214, 166, 95, 0.34);
+        .field-group.full {
+            grid-column: 1 / -1;
         }
 
-        .action-icon {
-            width: 48px;
-            height: 48px;
-            border-radius: 16px;
-            display: grid;
-            place-items: center;
-            font-size: 1.2rem;
-            flex-shrink: 0;
+        .field-group[hidden] {
+            display: none;
         }
 
-        .action-button.whatsapp .action-icon {
-            background: rgba(31, 181, 106, 0.16);
-            color: #2de07d;
-        }
-
-        .action-button.telegram .action-icon {
-            background: rgba(42, 159, 232, 0.16);
-            color: #54b7f5;
-        }
-
-        .action-button.phone .action-icon {
-            background: rgba(214, 166, 95, 0.14);
-            color: var(--gold-strong);
-        }
-
-        .action-button.map .action-icon {
-            background: rgba(255, 95, 95, 0.14);
-            color: #ff6e6e;
-        }
-
-        .action-text strong {
-            display: block;
-            margin-bottom: 4px;
-        }
-
-        .action-text span {
-            color: var(--muted);
-            font-size: 0.92rem;
-        }
-
-        .rating-block {
-            margin-top: 18px;
-            padding: 18px 20px;
-            border-radius: 24px;
-            display: flex;
-            justify-content: space-between;
-            gap: 16px;
-            align-items: center;
-            border: 1px solid var(--line);
-            background: rgba(255, 255, 255, 0.03);
-        }
-
-        .rating-left {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-        }
-
-        .rating-icon {
-            width: 48px;
-            height: 48px;
-            border-radius: 16px;
-            display: grid;
-            place-items: center;
-            background: rgba(255, 62, 62, 0.12);
-            color: #ff5d5d;
-        }
-
-        .rating-stars {
-            color: #ffd45a;
-            letter-spacing: 0.12em;
-        }
-
-        .rating-number {
-            font-size: 1.3rem;
-            font-weight: 800;
-        }
-
-        .section-divider {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            margin: 28px 0 22px;
-        }
-
-        .divider-line {
-            flex: 1;
-            height: 1px;
-            background: var(--line);
-        }
-
-        .divider-text {
-            color: #9f9889;
-            text-transform: uppercase;
-            font-size: 0.82rem;
-            letter-spacing: 0.12em;
-        }
-
-        .appointment-form {
-            display: grid;
-            gap: 14px;
-        }
-
-        .form-row-double {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 14px;
-        }
-
-        .form-row {
-            display: grid;
-            gap: 8px;
-        }
-
-        .form-row label {
-            color: var(--text);
-            font-size: 0.95rem;
+        .field-group label {
+            font-size: 13px;
             font-weight: 600;
+            color: #ded7ca;
+            display: flex;
+            align-items: center;
+            gap: 7px;
         }
 
-        .form-row label i {
-            color: var(--gold-strong);
-            margin-right: 8px;
+        .field-group label i {
+            color: var(--gold);
+            font-size: 12px;
         }
 
         .form-input,
         .form-select,
         .form-textarea {
             width: 100%;
-            min-height: 54px;
-            border-radius: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            background: rgba(255, 255, 255, 0.03);
+            background: rgba(10, 11, 14, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: var(--radius-md);
+            padding: 13px 15px;
+            font-size: 15px;
             color: var(--text);
-            padding: 0 16px;
             outline: none;
-            transition: border-color 0.2s ease, box-shadow 0.2s ease;
-        }
-
-        .form-textarea {
-            min-height: 128px;
-            padding: 16px;
-            resize: vertical;
-        }
-
-        .form-input::placeholder,
-        .form-textarea::placeholder {
-            color: #928a7b;
+            transition: border-color 0.18s ease, box-shadow 0.18s ease;
         }
 
         .form-input:focus,
         .form-select:focus,
         .form-textarea:focus {
-            border-color: rgba(214, 166, 95, 0.44);
-            box-shadow: 0 0 0 4px rgba(214, 166, 95, 0.08);
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(214, 166, 95, 0.16);
         }
 
-        .success-message {
-            display: none;
-            padding: 16px 18px;
-            border-radius: 18px;
-            background: rgba(31, 181, 106, 0.12);
-            border: 1px solid rgba(31, 181, 106, 0.24);
-            color: #d9ffe8;
+        .form-select option {
+            background: #14161b;
+            color: var(--text);
         }
 
-        .success-message.show {
-            display: block;
+        .form-textarea {
+            min-height: 88px;
+            resize: vertical;
         }
 
-        .submit-button {
+        .submit-btn {
             width: 100%;
+            margin-top: 18px;
+            padding: 15px 22px;
+            font-size: 15px;
         }
 
-        .submit-button.loading {
-            opacity: 0.8;
-            pointer-events: none;
+        .form-consent {
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 10px;
+            text-align: center;
         }
 
-        .info-grid {
-            margin-top: 26px;
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
+        .form-consent a { text-decoration: underline; }
+
+        .form-status {
+            display: none;
+            margin-top: 14px;
+            padding: 13px 16px;
+            border-radius: var(--radius-md);
+            font-size: 14px;
+            line-height: 1.45;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .form-status.is-visible { display: flex; }
+        .form-status.is-success {
+            background: rgba(34, 184, 110, 0.14);
+            border: 1px solid rgba(34, 184, 110, 0.42);
+            color: #aef4cf;
+        }
+        .form-status.is-error {
+            background: rgba(226, 109, 109, 0.14);
+            border: 1px solid rgba(226, 109, 109, 0.42);
+            color: #ffc5c5;
+        }
+        .form-status a { text-decoration: underline; font-weight: 700; }
+
+        .side-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .side-card {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
             gap: 14px;
         }
 
-        .info-block {
-            padding: 18px;
-            border-radius: 22px;
-            border: 1px solid var(--line);
-            background: rgba(255, 255, 255, 0.03);
+        .side-card h2 {
+            font-size: 18px;
+            font-weight: 700;
         }
 
-        .info-icon {
-            width: 46px;
-            height: 46px;
-            border-radius: 14px;
-            display: grid;
-            place-items: center;
-            background: rgba(214, 166, 95, 0.14);
-            color: var(--gold-strong);
-            margin-bottom: 14px;
-        }
-
-        .info-block h4 {
-            margin-bottom: 6px;
-        }
-
-        .info-block p {
+        .side-card p {
+            font-size: 14px;
             color: var(--muted);
-            font-size: 0.94rem;
         }
 
-        .aside-stack {
+        .quick-links {
             display: grid;
-            gap: 18px;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
         }
 
-        .aside-card {
+        .quick-links .btn {
+            width: 100%;
+            padding: 12px 10px;
+            font-size: 13px;
+        }
+
+        .rating-pill {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 12px 14px;
+            border-radius: var(--radius-md);
+            background: rgba(214, 166, 95, 0.08);
+            border: 1px solid var(--line-gold);
+            font-size: 13px;
+        }
+
+        .rating-pill strong {
+            color: var(--gold-strong);
+        }
+
+        .map-frame {
+            border-radius: var(--radius-md);
             overflow: hidden;
+            border: 1px solid var(--line);
+            height: 240px;
         }
 
-        .aside-image {
-            min-height: 290px;
-            background: #1b1d21;
-        }
-
-        .aside-image img {
+        .map-frame iframe {
             width: 100%;
             height: 100%;
-            object-fit: cover;
-            display: block;
-        }
-
-        .aside-content {
-            padding: 26px;
-        }
-
-        .aside-content h3 {
-            font-family: "Cormorant Garamond", serif;
-            font-size: 2rem;
-            line-height: 0.98;
-        }
-
-        .aside-content p {
-            margin-top: 12px;
-            color: var(--muted);
-        }
-
-        .aside-list {
-            margin-top: 18px;
-            display: grid;
-            gap: 12px;
-        }
-
-        .aside-list li {
-            list-style: none;
-            display: flex;
-            gap: 12px;
-            color: var(--muted);
-        }
-
-        .aside-list i {
-            color: var(--gold-strong);
-            margin-top: 4px;
-        }
-
-        .mini-map {
-            margin-top: 20px;
-            overflow: hidden;
-            border-radius: 22px;
-            border: 1px solid var(--line);
-        }
-
-        .mini-map iframe {
-            width: 100%;
-            height: 240px;
             border: 0;
         }
 
         .site-footer {
-            padding: 28px 0 96px;
-            color: #a1988b;
-            font-size: 0.95rem;
+            border-top: 1px solid var(--line);
+            padding: 24px 0 32px;
+            color: var(--muted);
+            font-size: 13px;
         }
 
         .footer-row {
-            padding-top: 22px;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
             display: flex;
+            align-items: center;
             justify-content: space-between;
-            gap: 16px;
+            gap: 14px;
             flex-wrap: wrap;
         }
 
         .footer-links {
             display: flex;
-            flex-wrap: wrap;
             gap: 16px;
+            flex-wrap: wrap;
         }
 
-        .mobile-bar {
-            position: fixed;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            z-index: 45;
-            display: none;
-            gap: 10px;
-            padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
-            background: rgba(9, 10, 12, 0.92);
-            backdrop-filter: blur(18px);
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        .mobile-bar .btn {
-            flex: 1;
-            min-height: 50px;
-            padding: 0 14px;
-            font-size: 0.94rem;
-        }
-
-        @media (max-width: 1080px) {
-            .hero-grid {
+        @media (max-width: 960px) {
+            .booking-layout {
                 grid-template-columns: 1fr;
             }
-
-            .info-grid,
-            .quick-actions {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
         }
 
-        @media (max-width: 760px) {
-            .site-header .container,
-            .header-actions {
-                gap: 10px;
-            }
+        @media (max-width: 640px) {
+            .container { width: calc(100% - 20px); }
+            .header-row { min-height: 58px; gap: 8px; }
+            .brand { min-width: 0; flex: 1; }
+            .brand-name { font-size: 16px; letter-spacing: 0.1em; }
+            .brand-geo { font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+            .header-actions .btn-secondary { padding: 9px 12px; font-size: 12px; }
+            .page-main { padding: 14px 0 28px; }
+            .card { padding: 18px 14px; border-radius: 20px; }
+            .form-grid { grid-template-columns: 1fr; }
+            .form-input, .form-select, .form-textarea { font-size: 16px; padding: 12px 13px; }
+            .mode-btn { font-size: 12px; padding: 9px 8px; }
+            .btn { white-space: normal; text-align: center; max-width: 100%; }
+            .header-actions .btn-primary { display: none; }
+        }
 
-            .header-actions .btn span {
-                display: none;
-            }
+        @media (max-width: 320px) {
+            .container { width: calc(100% - 10px); }
+            .header-row { min-height: 46px; }
+            .brand-name { font-size: 13px; letter-spacing: 0.08em; }
+            .brand-geo { display: none; }
+            .card, .side-card { padding: 12px 10px; border-radius: 14px; }
+            h1 { font-size: 22px; }
+            .mode-switch { grid-template-columns: 1fr; border-radius: 14px; }
+            .quick-links { grid-template-columns: 1fr; }
+            .form-input, .form-select, .form-textarea { font-size: 14px; padding: 10px; }
+            .map-frame { height: 160px; }
+        }
 
-            .hero {
-                padding-top: 22px;
-            }
-
-            .hero-shell {
-                padding: 22px;
-                border-radius: 28px;
-            }
-
-            .hero-copy h1 {
-                max-width: none;
-            }
-
-            .hero-points,
-            .quick-actions,
-            .form-row-double,
-            .info-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .appointment-card,
-            .aside-content {
-                padding: 22px;
-            }
-
-            .rating-block {
-                flex-direction: column;
-                align-items: flex-start;
-            }
-
-            .mobile-bar {
-                display: flex;
-            }
+        @media (max-width: 240px) {
+            .map-frame { display: none; }
+            .btn { padding: 9px 8px; font-size: 11px; }
         }
     </style>
 </head>
 <body>
     <header class="site-header">
-        <div class="container">
-            <a href="/" class="brand" aria-label="LuxAutoSpa">
-                <div class="brand-name">LUX<span>AUTO</span>SPA</div>
-                <div class="brand-note">Детейлинг-центр в Москве</div>
+        <div class="container header-row">
+            <a class="brand" href="/">
+                <span class="brand-name">LUX<span>AUTO</span>SPA</span>
+                <span class="brand-geo">Каширское ш., 23-й км • 10:00–20:00</span>
             </a>
             <div class="header-actions">
                 <a class="btn btn-secondary" href="/">
                     <i class="fas fa-arrow-left"></i>
-                    <span>На главную</span>
+                    На главную
                 </a>
-                <a class="btn btn-primary" href="https://yandex.ru/maps/?ll=37.743638%2C55.588394&rtd=0&rtext=~55.588394%2C37.743638&rtt=auto&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D214010422076&start_navigation=true&z=14&from=mapframe" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-route"></i>
-                    <span>Построить маршрут</span>
+                <a class="btn btn-primary" href="tel:+79636941515">
+                    <i class="fas fa-phone"></i>
+                    +7 (963) 694-15-15
                 </a>
             </div>
         </div>
     </header>
 
-    <main class="hero">
+    <main class="page-main">
         <div class="container">
-            <div class="hero-shell">
-                <div class="hero-grid">
-                    <div class="hero-copy">
-                        <div class="eyebrow">
-                            <i class="fas fa-calendar-check"></i>
-                            Запись в LuxAutoSpa
+            <div class="booking-layout">
+                <section class="card card-gold" aria-labelledby="bookingTitle">
+                    <h1 id="bookingTitle">Запись в LuxAutoSpa</h1>
+                    <p class="lead">Выберите свободное время прямо сейчас или оставьте телефон для быстрого расчёта стоимости — без предоплаты.</p>
+
+                    <div class="mode-switch" role="group" aria-label="Режим записи">
+                        <button type="button" class="mode-btn is-active" data-booking-mode="slot" aria-pressed="true">
+                            Выбрать дату и время
+                        </button>
+                        <button type="button" class="mode-btn" data-booking-mode="callback" aria-pressed="false">
+                            Быстрый расчёт без даты
+                        </button>
+                    </div>
+
+                    <form id="appointmentForm" novalidate>
+                        <div class="form-grid">
+                            <div class="field-group">
+                                <label for="phone"><i class="fas fa-phone"></i>Телефон *</label>
+                                <input type="tel" id="phone" name="phone" class="form-input" autocomplete="tel" placeholder="+7 (999) 123-45-67" required>
+                            </div>
+
+                            <div class="field-group">
+                                <label for="name"><i class="fas fa-user"></i>Ваше имя</label>
+                                <input type="text" id="name" name="name" class="form-input" autocomplete="name" placeholder="Например, Александр">
+                            </div>
+
+                            <div class="field-group">
+                                <label for="service"><i class="fas fa-wrench"></i>Услуга</label>
+                                <select id="service" name="service" class="form-select">
+                                    <option value="">Выберите услугу</option>
+                                    <option value="polishing">Полировка кузова (от 7 000 ₽)</option>
+                                    <option value="chemdry">Химчистка салона (от 6 000 ₽)</option>
+                                    <option value="restoration">Реставрация кожи и салона (от 4 000 ₽)</option>
+                                    <option value="washing">Перешив руля (от 6 000 ₽)</option>
+                                    <option value="ceiling">Перетяжка потолка</option>
+                                    <option value="ceramic">Керамика и защита кузова (от 25 000 ₽)</option>
+                                    <option value="painting">Локальная покраска и ремонт (от 6 000 ₽)</option>
+                                    <option value="glass">Полировка фар и стёкол (от 3 000 ₽)</option>
+                                    <option value="other">Другое / нужна консультация</option>
+                                </select>
+                            </div>
+
+                            <div class="field-group">
+                                <label for="car"><i class="fas fa-car"></i>Автомобиль</label>
+                                <input type="text" id="car" name="car" class="form-input" placeholder="Например, BMW X5 / Kia Rio">
+                            </div>
+
+                            <div class="field-group" data-schedule-field>
+                                <label for="date"><i class="far fa-calendar"></i>Желаемая дата *</label>
+                                <input type="date" id="date" name="date" class="form-input" required>
+                            </div>
+
+                            <div class="field-group" data-schedule-field>
+                                <label for="time"><i class="far fa-clock"></i>Свободное время *</label>
+                                <select id="time" name="time" class="form-select" required>
+                                    <option value="" selected disabled>Сначала выберите дату</option>
+                                </select>
+                            </div>
+
+                            <div class="field-group full">
+                                <label for="comment"><i class="far fa-comment"></i>Комментарий (необязательно)</label>
+                                <textarea id="comment" name="comment" class="form-textarea" placeholder="Например: светлый салон, потёртость на водительском сиденье, нужна оценка"></textarea>
+                            </div>
                         </div>
-                        <h1>Выберите удобный способ и запишитесь за пару минут</h1>
-                        <p>Можно сразу оставить заявку через форму, написать в WhatsApp или Telegram, позвонить нам или построить маршрут до студии. Всё собрано в одном месте, чтобы запись была быстрой и понятной.</p>
-                        <div class="hero-actions">
-                            <a class="btn btn-primary" href="#appointmentForm">
-                                <i class="fas fa-pen"></i>
-                                Заполнить форму
+
+                        <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Записаться на выбранное время</span>
+                        </button>
+
+                        <div class="form-status" role="status" aria-live="polite"></div>
+
+                        <p class="form-consent">
+                            Отправляя заявку, вы соглашаетесь с <a href="/privacy-policy/">политикой конфиденциальности</a> и <a href="/user-agreement/">пользовательским соглашением</a>.
+                        </p>
+                    </form>
+                </section>
+
+                <aside class="side-stack">
+                    <div class="side-card">
+                        <h2>Нужна оценка по фото?</h2>
+                        <p>Пришлите фото автомобиля или дефекта в мессенджер — назовём стоимость и срок за 5 минут.</p>
+                        <div class="quick-links">
+                            <a class="btn btn-tg" href="https://t.me/luxautospa" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-telegram"></i>
+                                Telegram
+                            </a>
+                            <a class="btn btn-wa" href="https://wa.me/79636941515?text=Здравствуйте!%20Хочу%20записаться%20в%20LuxAutoSpa" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-whatsapp"></i>
+                                WhatsApp
+                            </a>
+                            <a class="btn btn-secondary" href="tel:+79636941515">
+                                <i class="fas fa-phone"></i>
+                                Позвонить
                             </a>
                             <a class="btn btn-secondary" href="https://yandex.ru/maps/?ll=37.743638%2C55.588394&rtd=0&rtext=~55.588394%2C37.743638&rtt=auto&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D214010422076&start_navigation=true&z=14&from=mapframe" target="_blank" rel="noopener noreferrer">
                                 <i class="fas fa-route"></i>
-                                Построить маршрут
+                                Маршрут
                             </a>
                         </div>
-                        <div class="hero-points">
-                            <div class="hero-point">
-                                <strong>4.9</strong>
-                                <span>рейтинг на Яндекс Картах и 187 отзывов</span>
-                            </div>
-                            <div class="hero-point">
-                                <strong>10:00-20:00</strong>
-                                <span>ежедневно, чтобы было проще выбрать время</span>
-                            </div>
-                            <div class="hero-point">
-                                <strong>4 способа</strong>
-                                <span>формат связи на выбор без ожидания и поисков</span>
-                            </div>
+                        <a class="rating-pill" href="https://yandex.ru/maps/-/CPu0nWmW" target="_blank" rel="noopener noreferrer">
+                            <span><strong>★ 4.9</strong> на Яндекс Картах • 187 отзывов</span>
+                            <span>Читать →</span>
+                        </a>
+                    </div>
+
+                    <div class="side-card">
+                        <h2>Адрес студии</h2>
+                        <p>Каширское шоссе, 23-й километр, вл1с2 (пос. Совхоза имени Ленина). Ежедневно 10:00–20:00.</p>
+                        <div class="map-frame">
+                            <iframe src="https://yandex.ru/map-widget/v1/?ll=37.744724%2C55.588347&mode=search&oid=214010422076&ol=biz&z=18.97" loading="lazy" allowfullscreen title="Карта проезда в LuxAutoSpa"></iframe>
                         </div>
                     </div>
-
-                    <div class="aside-stack">
-                        <section class="appointment-card card">
-                            <h2 class="card-title">Запишитесь на детейлинг</h2>
-                            <p class="card-subtitle">Оставьте заявку через форму или выберите удобный способ связи прямо сейчас.</p>
-
-                            <div class="quick-actions">
-                                <a href="https://wa.me/79636941515?text=Здравствуйте!%20Хочу%20записаться%20на%20детейлинг" target="_blank" rel="noopener noreferrer" class="action-button whatsapp">
-                                    <div class="action-icon"><i class="fab fa-whatsapp"></i></div>
-                                    <div class="action-text">
-                                        <strong>WhatsApp</strong>
-                                        <span>Быстро написать</span>
-                                    </div>
-                                </a>
-                                <a href="https://t.me/luxautospa" target="_blank" rel="noopener noreferrer" class="action-button telegram">
-                                    <div class="action-icon"><i class="fab fa-telegram"></i></div>
-                                    <div class="action-text">
-                                        <strong>Telegram</strong>
-                                        <span>Удобно для переписки</span>
-                                    </div>
-                                </a>
-                                <a href="tel:+79636941515" class="action-button phone">
-                                    <div class="action-icon"><i class="fas fa-phone-alt"></i></div>
-                                    <div class="action-text">
-                                        <strong>Позвонить</strong>
-                                        <span>Если хотите быстрее обсудить</span>
-                                    </div>
-                                </a>
-                                <a href="https://yandex.ru/maps/?ll=37.743638%2C55.588394&rtd=0&rtext=~55.588394%2C37.743638&rtt=auto&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D214010422076&start_navigation=true&z=14&from=mapframe" target="_blank" rel="noopener noreferrer" class="action-button map">
-                                    <div class="action-icon"><i class="fas fa-route"></i></div>
-                                    <div class="action-text">
-                                        <strong>Построить маршрут</strong>
-                                        <span>Сразу открыть путь до студии</span>
-                                    </div>
-                                </a>
-                            </div>
-
-                            <div class="rating-block">
-                                <div class="rating-left">
-                                    <div class="rating-icon"><i class="fab fa-yandex"></i></div>
-                                    <div>
-                                        <div class="rating-stars">★★★★★</div>
-                                        <div><span class="rating-number">4.9</span> <span style="color: #8e8678;">• 187 отзывов</span></div>
-                                    </div>
-                                </div>
-                                <a class="btn btn-secondary" href="https://yandex.ru/maps/-/CPu0nWmW" target="_blank" rel="noopener noreferrer">Читать отзывы</a>
-                            </div>
-
-                            <div class="section-divider">
-                                <div class="divider-line"></div>
-                                <span class="divider-text">или оставьте заявку</span>
-                                <div class="divider-line"></div>
-                            </div>
-
-                            <form class="appointment-form" id="appointmentForm">
-                                <div class="form-row-double">
-                                    <div class="form-row">
-                                        <label for="name"><i class="fas fa-user"></i> Ваше имя</label>
-                                        <input type="text" id="name" name="name" class="form-input" placeholder="Например, Александр" required>
-                                    </div>
-                                    <div class="form-row">
-                                        <label for="phone"><i class="fas fa-phone"></i> Телефон</label>
-                                        <input type="tel" id="phone" name="phone" class="form-input" placeholder="+7 (999) 123-45-67" required>
-                                    </div>
-                                </div>
-
-                                <div class="form-row-double">
-                                    <div class="form-row">
-                                        <label for="car"><i class="fas fa-car"></i> Автомобиль</label>
-                                        <input type="text" id="car" name="car" class="form-input" placeholder="Марка и модель">
-                                    </div>
-                                    <div class="form-row">
-                                        <label for="service"><i class="fas fa-tools"></i> Услуга</label>
-                                        <select id="service" name="service" class="form-select">
-                                            <option value="" selected disabled>Выберите услугу</option>
-                                            <option value="polishing">Полировка кузова</option>
-                                            <option value="chemdry">Химчистка салона</option>
-                                            <option value="restoration">Реставрация кожи</option>
-                                            <option value="ceramic">Керамическое покрытие</option>
-                                            <option value="washing">Перешив руля</option>
-                                            <option value="other">Другое</option>
-                                        </select>
-                                    </div>
-                                </div>
-
-                                <div class="form-row-double">
-                                    <div class="form-row">
-                                        <label for="date"><i class="fas fa-calendar-alt"></i> Желаемая дата</label>
-                                        <input type="date" id="date" name="date" class="form-input">
-                                    </div>
-                                    <div class="form-row">
-                                        <label for="time"><i class="fas fa-clock"></i> Желаемое время</label>
-                                        <select id="time" name="time" class="form-select" required>
-                                            <option value="" selected disabled>Выберите время</option>
-                                        </select>
-                                    </div>
-                                </div>
-
-                                <div class="form-row">
-                                    <label for="comment"><i class="fas fa-comment"></i> Комментарий</label>
-                                    <textarea id="comment" name="comment" class="form-textarea" placeholder="Например: светлый салон, нужна химчистка и консультация по коже"></textarea>
-                                </div>
-
-                                <div class="success-message" id="successMessage">
-                                    <i class="fas fa-check-circle" style="margin-right: 10px;"></i>
-                                    Спасибо! Ваша заявка принята, мы свяжемся с вами в ближайшее время.
-                                </div>
-
-                                <button type="submit" class="btn btn-primary submit-button" id="submitBtn">
-                                    <i class="fas fa-paper-plane"></i>
-                                    <span>Отправить заявку</span>
-                                </button>
-                            </form>
-
-                            <div class="info-grid">
-                                <div class="info-block">
-                                    <div class="info-icon"><i class="fas fa-clock"></i></div>
-                                    <h4>Ежедневно</h4>
-                                    <p>Работаем с 10:00 до 20:00 без лишней спешки.</p>
-                                </div>
-                                <div class="info-block">
-                                    <div class="info-icon"><i class="fas fa-map-pin"></i></div>
-                                    <h4>Удобный адрес</h4>
-                                    <p>Каширское шоссе, 23-й километр, вл1с2.</p>
-                                </div>
-                                <div class="info-block">
-                                    <div class="info-icon"><i class="fas fa-shield-alt"></i></div>
-                                    <h4>Гарантия</h4>
-                                    <p>На все виды работ и аккуратный подход к авто.</p>
-                                </div>
-                            </div>
-                        </section>
-
-                        <section class="aside-card card">
-                            <div class="aside-image">
-                                <img class="progressive-image" src="/assets/images/optimized/gallery/3-480.jpg" data-full-src="/assets/images/optimized/gallery/3-960.jpg" width="1264" height="848" alt="Салон автомобиля после детейлинга" loading="lazy" decoding="async" onerror="this.src='https://via.placeholder.com/1200x800/1b1d21/f5f1e8?text=LuxAutoSpa';">
-                            </div>
-                            <div class="aside-content">
-                                <h3>Чтобы запись заняла минимум времени</h3>
-                                <p>Если вы не уверены, какую услугу выбрать, просто опишите задачу в форме или напишите нам. Подскажем, что даст лучший результат именно в вашем случае.</p>
-                                <ul class="aside-list">
-                                    <li><i class="fas fa-check"></i><span>Можно оставить заявку через форму и спокойно дождаться обратной связи.</span></li>
-                                    <li><i class="fas fa-check"></i><span>Можно сразу написать в WhatsApp или Telegram, если удобнее обсудить детали в переписке.</span></li>
-                                    <li><i class="fas fa-check"></i><span>Если уже решили приехать, откройте маршрут и быстро найдёте студию.</span></li>
-                                </ul>
-                                <div class="mini-map">
-                                    <iframe src="https://yandex.ru/map-widget/v1/?ll=37.744724%2C55.588347&mode=search&oid=214010422076&ol=biz&z=18.97" loading="lazy" allowfullscreen title="Карта LuxAutoSpa"></iframe>
-                                </div>
-                            </div>
-                        </section>
-                    </div>
-                </div>
+                </aside>
             </div>
         </div>
     </main>
 
     <footer class="site-footer">
-        <div class="container">
-            <div class="footer-row">
-                <span>© <span id="year"></span> LuxAutoSpa. Запись на детейлинг, химчистку, полировку и восстановление салона.</span>
-                <div class="footer-links">
-                    <a href="/">Главная</a>
-                    <a href="https://wa.me/79636941515?text=Здравствуйте!%20Хочу%20записаться%20на%20детейлинг" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-                    <a href="https://t.me/luxautospa" target="_blank" rel="noopener noreferrer">Telegram</a>
-                    <a href="https://yandex.ru/maps/?ll=37.743638%2C55.588394&rtd=0&rtext=~55.588394%2C37.743638&rtt=auto&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D214010422076&start_navigation=true&z=14&from=mapframe" target="_blank" rel="noopener noreferrer">Маршрут</a>
-                </div>
+        <div class="container footer-row">
+            <span>© <span id="year"></span> LuxAutoSpa. Детейлинг-центр на Каширском шоссе.</span>
+            <div class="footer-links">
+                <a href="/">Главная</a>
+                <a href="/privacy-policy/">Политика конфиденциальности</a>
+                <a href="/user-agreement/">Соглашение</a>
             </div>
         </div>
     </footer>
 
-    <div class="mobile-bar">
-        <a class="btn btn-secondary" href="https://yandex.ru/maps/?ll=37.743638%2C55.588394&rtd=0&rtext=~55.588394%2C37.743638&rtt=auto&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D214010422076&start_navigation=true&z=14&from=mapframe" target="_blank" rel="noopener noreferrer">
-            <i class="fas fa-route"></i>
-            Маршрут
-        </a>
-        <a class="btn btn-primary" href="#appointmentForm">
-            <i class="fas fa-calendar-check"></i>
-            Записаться
-        </a>
-    </div>
-
+    <script src="/js/forms.js" defer></script>
     <script>
         document.getElementById("year").textContent = new Date().getFullYear();
-
-        document.addEventListener("DOMContentLoaded", function () {
-            const form = document.getElementById("appointmentForm");
-            const submitBtn = document.getElementById("submitBtn");
-            const successMessage = document.getElementById("successMessage");
-            const params = new URLSearchParams(window.location.search);
-            const dateInput = document.getElementById("date");
-            const timeSelect = document.getElementById("time");
-            const phoneInput = document.getElementById("phone");
-            const nameInput = document.getElementById("name");
-
-            const schedule = [
-                "10:00", "11:00", "12:00", "13:00", "14:00",
-                "15:00", "16:00", "17:00", "18:00", "19:00"
-            ];
-
-            function fillTimeOptions() {
-                timeSelect.innerHTML = '<option value="" selected disabled>Выберите время</option>';
-                schedule.forEach(function (time) {
-                    const option = document.createElement("option");
-                    option.value = time;
-                    option.textContent = time;
-                    timeSelect.appendChild(option);
-                });
-            }
-
-            if (dateInput) {
-                const today = new Date().toISOString().split("T")[0];
-                dateInput.min = today;
-                dateInput.addEventListener("change", fillTimeOptions);
-            }
-
-            fillTimeOptions();
-
-            if (phoneInput) {
-    phoneInput.addEventListener("input", function () {
-        let digits = this.value.replace(/\D/g, "");
-
-        // 8XXXXXXXXXX -> 7XXXXXXXXXX
-        if (digits.startsWith("8")) {
-            digits = "7" + digits.slice(1);
-        }
-
-        // Если начали сразу с 9...
-        if (!digits.startsWith("7")) {
-            digits = "7" + digits;
-        }
-
-        digits = digits.slice(0, 11);
-
-        const number = digits.slice(1);
-
-        let result = "+7";
-
-        if (number.length > 0) {
-            result += " (" + number.slice(0, 3);
-        }
-
-        if (number.length >= 3) {
-            result += ") ";
-        }
-
-        if (number.length > 3) {
-            result += number.slice(3, 6);
-        }
-
-        if (number.length > 6) {
-            result += "-" + number.slice(6, 8);
-        }
-
-        if (number.length > 8) {
-            result += "-" + number.slice(8, 10);
-        }
-
-        this.value = result;
-    });
-}
-
-            if (nameInput && params.get("name")) {
-                nameInput.value = params.get("name");
-            }
-
-            if (phoneInput && params.get("phone")) {
-                phoneInput.value = params.get("phone");
-            }
-
-            if (form) {
-                form.addEventListener("submit", function (event) {
-                    event.preventDefault();
-
-                    const name = document.getElementById("name").value.trim();
-                    const phone = document.getElementById("phone").value.trim();
-
-                    if (!name || !phone) {
-                        alert("Пожалуйста, заполните имя и телефон.");
-                        return;
-                    }
-
-                    submitBtn.classList.add("loading");
-                    submitBtn.innerHTML = '<i class="fas fa-spinner"></i><span>Отправка...</span>';
-
-                    const formData = {
-                        name: name,
-                        phone: phone,
-                        car: document.getElementById("car").value.trim(),
-                        service: document.getElementById("service").value,
-                        date: document.getElementById("date").value,
-                        time: document.getElementById("time").value,
-                        comment: document.getElementById("comment").value.trim()
-                    };
-
-                    const serviceNames = {
-                        polishing: "Полировка кузова",
-                        chemdry: "Химчистка салона",
-                        restoration: "Реставрация кожи",
-                        ceramic: "Керамическое покрытие",
-                        washing: "Перешив руля",
-                        other: "Другое"
-                    };
-
-                    let message = "Здравствуйте! Хочу записаться в LuxAutoSpa.\n";
-                    message += "Имя: " + formData.name + "\n";
-                    message += "Телефон: " + formData.phone + "\n";
-                    message += "Автомобиль: " + (formData.car || "Не указан") + "\n";
-                    message += "Услуга: " + (serviceNames[formData.service] || "Не выбрана") + "\n";
-
-                    if (formData.date) {
-                        const date = new Date(formData.date);
-                        const formattedDate = date.toLocaleDateString("ru-RU", { day: "numeric", month: "long" });
-                        message += "Дата: " + formattedDate + "\n";
-                    }
-
-                    if (formData.time) {
-                        message += "Время: " + formData.time + "\n";
-                    }
-
-                    if (formData.comment) {
-                        message += "Комментарий: " + formData.comment;
-                    }
-
-                    setTimeout(function () {
-                        submitBtn.classList.remove("loading");
-                        submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i><span>Отправить заявку</span>';
-                        successMessage.classList.add("show");
-                        console.log(message);
-
-                        setTimeout(function () {
-                            successMessage.classList.remove("show");
-                        }, 5000);
-                    }, 900);
-                });
-            }
-
-            const progressiveImages = document.querySelectorAll("img[data-full-src]");
-            const loadProgressiveImage = function (image) {
-                if (!image || image.dataset.loaded === "true") {
-                    return;
-                }
-
-                const fullSrc = image.dataset.fullSrc;
-                const preloader = new Image();
-                preloader.decoding = "async";
-                preloader.src = fullSrc;
-                preloader.onload = function () {
-                    image.src = fullSrc;
-                    image.dataset.loaded = "true";
-                };
-                preloader.onerror = function () {
-                    image.src = fullSrc;
-                    image.dataset.loaded = "true";
-                };
-            };
-
-            if ("IntersectionObserver" in window) {
-                const progressiveObserver = new IntersectionObserver(function (entries, observer) {
-                    entries.forEach(function (entry) {
-                        if (!entry.isIntersecting) {
-                            return;
-                        }
-
-                        loadProgressiveImage(entry.target);
-                        observer.unobserve(entry.target);
-                    });
-                }, { rootMargin: "200px 0px" });
-
-                progressiveImages.forEach(function (image) {
-                    progressiveObserver.observe(image);
-                });
-            } else {
-                progressiveImages.forEach(loadProgressiveImage);
-            }
-        });
     </script>
-    <script src="/js/forms.js"></script>
 </body>
 </html>
