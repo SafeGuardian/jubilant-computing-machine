@@ -6,6 +6,7 @@ Disallow: /admin/
 Disallow: /cgi-bin/
 Disallow: /tmp/
 Disallow: /private/
+Disallow: /v-old/
 Disallow: /*.php$
 Disallow: /*.log$
 Disallow: /search
@@ -26,6 +27,7 @@ Disallow: /admin/
 Disallow: /cgi-bin/
 Disallow: /tmp/
 Disallow: /private/
+Disallow: /v-old/
 Allow: /assets/
 Allow: /js/
 Allow: /$
@@ -40,6 +42,7 @@ Disallow: /admin/
 Disallow: /cgi-bin/
 Disallow: /tmp/
 Disallow: /private/
+Disallow: /v-old/
 Allow: /assets/
 Allow: /js/
 Allow: /$
@@ -50,6 +53,7 @@ User-agent: Googlebot-Image
 Allow: /assets/images/
 Disallow: /admin/
 Disallow: /private/
+Disallow: /v-old/
 
 User-agent: YandexImages
 Allow: /assets/images/

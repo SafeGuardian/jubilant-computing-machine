@@ -2,7 +2,8 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <script src="/js/ab-test.js"></script>
     <title>LuxAutoSpa | Детейлинг-центр на Каширском шоссе (Юг Москвы)</title>
     <meta name="description" content="Детейлинг, химчистка, полировка, керамика, перешив руля и реставрация кожи на Каширском шоссе. Оценка по фото за 5 минут, понятные цены и запись онлайн.">
     <meta name="theme-color" content="#0e0f12">
@@ -120,6 +121,18 @@
         button, input, select, textarea {
             font: inherit;
             color: inherit;
+        }
+
+        .hero-shell > *,
+        .lead-shell > *,
+        .contacts-grid > *,
+        .services-grid > *,
+        .works-grid > *,
+        .reviews-grid > *,
+        .studio-strip > *,
+        .form-grid > * {
+            min-width: 0;
+            max-width: 100%;
         }
 
         .container {
@@ -1194,34 +1207,56 @@
 
         @media (max-width: 680px) {
             body {
-                padding-bottom: 76px;
+                padding-bottom: 72px;
             }
             .container {
-                width: calc(100% - 24px);
+                width: calc(100% - 20px);
             }
             .header-row {
-                min-height: 64px;
+                min-height: 58px;
+                gap: 8px;
+            }
+            .brand {
+                min-width: 0;
+                flex: 1;
+            }
+            .brand-name {
+                font-size: 16px;
+                letter-spacing: 0.1em;
+            }
+            .brand-geo {
+                font-size: 11px;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
             }
             .header-actions .btn-secondary {
                 display: none;
             }
-            .brand-geo {
-                font-size: 11px;
+            .header-actions .btn-primary {
+                padding: 9px 12px;
+                font-size: 12px;
+                gap: 6px;
+            }
+            .btn {
+                white-space: normal;
+                text-align: center;
+                max-width: 100%;
             }
             .hero {
-                padding: 16px 0 28px;
+                padding: 14px 0 24px;
             }
             .hero-shell {
-                padding: 20px 16px;
-                gap: 22px;
-                border-radius: 22px;
+                padding: 18px 14px;
+                gap: 20px;
+                border-radius: 20px;
             }
             .hero h1 {
-                font-size: 34px;
+                font-size: 30px;
             }
             .hero-lead {
                 font-size: 14px;
-                margin-bottom: 18px;
+                margin-bottom: 16px;
             }
             .hero-cta-group {
                 display: grid;
@@ -1241,13 +1276,13 @@
                 gap: 8px;
             }
             .stat-box {
-                padding: 10px 10px;
+                padding: 10px 8px;
             }
             .stat-box strong {
-                font-size: 18px;
+                font-size: 17px;
             }
             .section {
-                padding: 32px 0;
+                padding: 28px 0;
             }
             .services-grid,
             .works-grid,
@@ -1258,24 +1293,44 @@
                 grid-template-columns: 1fr;
             }
             .lead-shell {
-                padding: 22px 16px;
-                border-radius: 22px;
+                padding: 20px 14px;
+                border-radius: 20px;
+                gap: 20px;
+            }
+            .messenger-box {
+                padding: 16px 14px;
+            }
+            .messenger-stack .btn {
+                padding: 12px 14px;
+                font-size: 13px;
+            }
+            .form-submit-row {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 10px;
+            }
+            .form-submit-row .btn {
+                width: 100%;
+            }
+            .field {
+                font-size: 16px;
+                padding: 13px 14px;
             }
             .class-tabs {
                 width: 100%;
             }
             .class-tab {
                 flex: 1;
-                padding: 9px 10px;
+                padding: 8px 6px;
                 font-size: 12px;
             }
             .contact-card {
-                padding: 20px 16px;
-                border-radius: 22px;
+                padding: 18px 14px;
+                border-radius: 20px;
             }
             .contact-actions .btn {
                 flex: 1 1 calc(50% - 6px);
-                padding: 12px 10px;
+                padding: 11px 8px;
                 font-size: 13px;
             }
             .mobile-bar {
@@ -1287,7 +1342,7 @@
                 display: grid;
                 grid-template-columns: auto auto 1fr;
                 gap: 8px;
-                padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+                padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
                 background: rgba(14, 15, 18, 0.96);
                 backdrop-filter: blur(12px);
                 border-top: 1px solid var(--line);
@@ -1298,8 +1353,110 @@
                 transform: translateY(0);
             }
             .mobile-bar .btn {
-                padding: 12px 14px;
+                padding: 11px 12px;
                 font-size: 13px;
+            }
+        }
+
+        /* Smartwatch & ultra-narrow screens (Apple Watch / Wear OS / 200-320px) */
+        @media (max-width: 320px) {
+            body {
+                padding-bottom: 16px;
+                font-size: 13px;
+            }
+            .container {
+                width: calc(100% - 10px);
+            }
+            .header-row {
+                min-height: 46px;
+                gap: 6px;
+            }
+            .brand-name {
+                font-size: 13px;
+                letter-spacing: 0.08em;
+            }
+            .brand-geo {
+                display: none;
+            }
+            .header-actions .btn-primary {
+                padding: 7px 10px;
+                font-size: 11px;
+            }
+            .hero {
+                padding: 8px 0 16px;
+            }
+            .hero-shell,
+            .lead-shell,
+            .service-card,
+            .review-card,
+            .contact-card,
+            .messenger-box {
+                padding: 12px 10px;
+                border-radius: 14px;
+            }
+            .hero h1 {
+                font-size: 22px;
+                margin-bottom: 10px;
+            }
+            .section-head h2,
+            .lead-shell h2 {
+                font-size: 21px;
+            }
+            .pill {
+                font-size: 11px;
+                padding: 5px 9px;
+            }
+            .hero-cta-group {
+                grid-template-columns: 1fr;
+            }
+            .hero-stats {
+                grid-template-columns: 1fr;
+            }
+            .class-tabs {
+                flex-direction: column;
+                border-radius: 14px;
+            }
+            .service-foot {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .service-more {
+                text-align: center;
+            }
+            .chip {
+                font-size: 11px;
+                padding: 6px 10px;
+            }
+            .field {
+                font-size: 14px;
+                padding: 10px;
+            }
+            .ba-caption {
+                padding: 10px;
+            }
+            .ba-handle {
+                width: 30px;
+                height: 30px;
+                font-size: 11px;
+            }
+            .mobile-bar {
+                display: none !important;
+            }
+        }
+
+        @media (max-width: 240px) {
+            .header-actions .btn-primary span,
+            .hero-micro,
+            .contact-map {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 19px;
+            }
+            .btn {
+                padding: 9px 8px;
+                font-size: 11px;
+                gap: 5px;
             }
         }
     </style>
@@ -1987,16 +2144,36 @@
             range?.addEventListener("input", () => update(range.value));
         });
 
-        // Show mobile sticky bar only after scrolling past Hero
+        // Show mobile sticky bar only after Hero and hide when quick-form or keyboard is active
         const heroEl = document.getElementById("hero");
+        const quickFormEl = document.getElementById("quick-form");
         const mobileBar = document.getElementById("mobileBar");
         if (heroEl && mobileBar && "IntersectionObserver" in window) {
+            let heroVisible = true;
+            let formVisible = false;
+            let inputFocused = false;
+            function syncMobileBar() {
+                mobileBar.classList.toggle("is-visible", !heroVisible && !formVisible && !inputFocused);
+            }
             const obs = new IntersectionObserver((entries) => {
                 entries.forEach((entry) => {
-                    mobileBar.classList.toggle("is-visible", !entry.isIntersecting);
+                    if (entry.target === heroEl) heroVisible = entry.isIntersecting;
+                    if (entry.target === quickFormEl) formVisible = entry.isIntersecting;
                 });
+                syncMobileBar();
             }, { threshold: 0.15 });
             obs.observe(heroEl);
+            if (quickFormEl) obs.observe(quickFormEl);
+            document.addEventListener("focusin", (e) => {
+                if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) {
+                    inputFocused = true;
+                    syncMobileBar();
+                }
+            });
+            document.addEventListener("focusout", () => {
+                inputFocused = false;
+                syncMobileBar();
+            });
         }
     </script>
 </body>

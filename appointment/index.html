@@ -2,7 +2,8 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <script src="/js/ab-test.js"></script>
     <title>Онлайн-запись в LuxAutoSpa | Детейлинг на Каширском шоссе</title>
     <meta name="description" content="Запись на детейлинг, полировку, химчистку, керамику и реставрацию кожи в LuxAutoSpa. Выбор свободного времени онлайн или быстрый расчёт стоимости.">
     <meta name="theme-color" content="#0e0f12">
@@ -62,6 +63,14 @@
 
         a { color: inherit; text-decoration: none; }
         button, input, select, textarea { font: inherit; color: inherit; }
+
+        .booking-layout > *,
+        .form-grid > *,
+        .field-group,
+        .side-card {
+            min-width: 0;
+            max-width: 100%;
+        }
 
         .container {
             width: min(var(--container), calc(100% - 32px));
@@ -412,12 +421,37 @@
         }
 
         @media (max-width: 640px) {
-            .container { width: calc(100% - 24px); }
-            .page-main { padding: 16px 0 32px; }
-            .card { padding: 20px 16px; border-radius: 22px; }
+            .container { width: calc(100% - 20px); }
+            .header-row { min-height: 58px; gap: 8px; }
+            .brand { min-width: 0; flex: 1; }
+            .brand-name { font-size: 16px; letter-spacing: 0.1em; }
+            .brand-geo { font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+            .header-actions .btn-secondary { padding: 9px 12px; font-size: 12px; }
+            .page-main { padding: 14px 0 28px; }
+            .card { padding: 18px 14px; border-radius: 20px; }
             .form-grid { grid-template-columns: 1fr; }
-            .mode-btn { font-size: 12px; padding: 10px 8px; }
+            .form-input, .form-select, .form-textarea { font-size: 16px; padding: 12px 13px; }
+            .mode-btn { font-size: 12px; padding: 9px 8px; }
+            .btn { white-space: normal; text-align: center; max-width: 100%; }
             .header-actions .btn-primary { display: none; }
+        }
+
+        @media (max-width: 320px) {
+            .container { width: calc(100% - 10px); }
+            .header-row { min-height: 46px; }
+            .brand-name { font-size: 13px; letter-spacing: 0.08em; }
+            .brand-geo { display: none; }
+            .card, .side-card { padding: 12px 10px; border-radius: 14px; }
+            h1 { font-size: 22px; }
+            .mode-switch { grid-template-columns: 1fr; border-radius: 14px; }
+            .quick-links { grid-template-columns: 1fr; }
+            .form-input, .form-select, .form-textarea { font-size: 14px; padding: 10px; }
+            .map-frame { height: 160px; }
+        }
+
+        @media (max-width: 240px) {
+            .map-frame { display: none; }
+            .btn { padding: 9px 8px; font-size: 11px; }
         }
     </style>
 </head>

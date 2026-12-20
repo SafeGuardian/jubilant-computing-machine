@@ -24,19 +24,39 @@ function getDataLayer() {
     return window.dataLayer;
 }
 
+function getAbContext() {
+    if (window.LUX_AB && window.LUX_AB.variant) {
+        return {
+            ab_test: window.LUX_AB.experiment || "lux_redesign_v1",
+            ab_variant: window.LUX_AB.variant,
+        };
+    }
+    return {
+        ab_test: "lux_redesign_v1",
+        ab_variant: window.location.pathname.startsWith("/v-old") ? "old" : "new",
+    };
+}
+
 function getPageType() {
-    return window.location.pathname.startsWith("/appointment") ? "appointment" : "main";
+    return window.location.pathname.includes("/appointment") ? "appointment" : "main";
 }
 
 function trackGoal(goal, params = {}) {
+    const ab = getAbContext();
+    const enriched = { ...ab, ...params };
     getDataLayer().push({
         event: goal,
-        metrika: { goal, page: getPageType(), ...params },
+        metrika: { goal, page: getPageType(), ...enriched },
     });
 
     if (typeof window.ym === "function") {
-        window.ym(METRIKA_COUNTER_ID, "reachGoal", goal, params);
+        window.ym(METRIKA_COUNTER_ID, "reachGoal", goal, enriched);
     }
+}
+
+function trackAbLead(leadType, params = {}) {
+    const ab = getAbContext();
+    trackGoal(`ab_${ab.ab_variant}_lead`, { lead_type: leadType, ...params });
 }
 
 function trackFormSubmission(formType, payload = {}) {
@@ -228,6 +248,7 @@ function initQuickCallbackForm(formId) {
                 form_id: formId,
                 service: serviceKey || "unspecified",
             });
+            trackAbLead("callback", { service: serviceKey || "unspecified" });
             trackFormSubmission("callback", { service: serviceKey });
             form.reset();
             showFormStatus(
@@ -402,6 +423,7 @@ function initAppointmentPageForm() {
                     selected_date: date,
                     selected_time: time,
                 });
+                trackAbLead("appointment", { service: payload.service });
                 trackFormSubmission("appointment", payload);
                 showFormStatus(
                     statusEl,
@@ -419,6 +441,7 @@ function initAppointmentPageForm() {
                     page: "appointment",
                     service: service || "unspecified",
                 });
+                trackAbLead("callback", { service: service || "unspecified" });
                 trackFormSubmission("callback", { service });
                 showFormStatus(
                     statusEl,
