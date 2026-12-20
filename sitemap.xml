@@ -1,0 +1,741 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://luxautospa.ru/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd
+        http://www.google.com/schemas/sitemap-image/1.1
+        http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
+
+    <!-- Главная страница -->
+    <url>
+        <loc>https://luxautospa.ru/</loc>
+        <lastmod>2026-03-08T10:30:00+03:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/logo.png</image:loc>
+            <image:title>LuxAutoSpa - Премиальный детейлинг</image:title>
+            <image:caption>Премиальный детейлинг центр в Москве</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Основные разделы (якоря) - указываем как отдельные URL для SEO -->
+    <url>
+        <loc>https://luxautospa.ru/#about</loc>
+        <lastmod>2026-03-08T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <url>
+        <loc>https://luxautospa.ru/#service</loc>
+        <lastmod>2026-03-08T10:30:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <url>
+        <loc>https://luxautospa.ru/#contacts</loc>
+        <lastmod>2026-03-08T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/lokalnaya-pokraska-avto-moskva/</loc>
+        <lastmod>2026-07-08T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/gallery/4.png</image:loc>
+            <image:title>Локальная покраска авто в Москве</image:title>
+            <image:caption>Локальная покраска бампера, крыла и ремонт ЛКП</image:caption>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://luxautospa.ru/lokalnaya-pokraska-avtomobilya-moskva/</loc>
+        <lastmod>2026-07-21T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.82</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/himchistka-salona-avtomobilya-moskva/</loc>
+        <lastmod>2026-07-08T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/after/top_after.png</image:loc>
+            <image:title>Химчистка салона автомобиля в Москве</image:title>
+            <image:caption>Химчистка сидений, потолка, багажника и полная химчистка салона</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/polirovka-avtomobilya-moskva/</loc>
+        <lastmod>2026-07-08T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/after/polirovka.png</image:loc>
+            <image:title>Полировка автомобиля в Москве</image:title>
+            <image:caption>Полировка кузова, царапин и восстановление блеска автомобиля</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Страницы услуг -->
+    <!-- <url>
+        <loc>https://luxautospa.ru/services/polishing/</loc>
+        <lastmod>2026-03-01T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://avatars.mds.yandex.net/get-sprav-products/2893106/2a00000190cea75ec9448d9c325a2aa48611/XXXL</image:loc>
+            <image:title>Полировка кузова автомобиля</image:title>
+            <image:caption>Профессиональная полировка кузова</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/services/chemdry/</loc>
+        <lastmod>2026-03-05T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://avatars.mds.yandex.net/get-sprav-products/2791887/2a00000191fed7ae8c8bae9808cf3bf50d87/XXXL</image:loc>
+            <image:title>Химчистка салона автомобиля</image:title>
+            <image:caption>Глубокая химчистка салона</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/services/painting/</loc>
+        <lastmod>2026-02-28T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://avatars.mds.yandex.net/get-sprav-products/10324913/2a0000018fc3c48d831213bc900b1f697ee7/XXXL</image:loc>
+            <image:title>Покраска автомобиля</image:title>
+            <image:caption>Профессиональная покраска автомобиля</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/services/glass-polishing/</loc>
+        <lastmod>2026-03-03T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url> -->
+
+    <url>
+        <loc>https://luxautospa.ru/polirovka-kuzova-avtomobilya-moskva/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/vosstanovitelnaya-polirovka-avto-moskva/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/polirovka-avto-kashirskoe-shosse/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/polirovka-avto-yug-moskvy/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/polirovka-far-moskva/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.78</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/himchistka-sideniy-avtomobilya-moskva/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/himchistka-potolka-avtomobilya-moskva/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.82</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/himchistka-salona-kashirskoe-shosse/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/deteyling-kashirskoe-shosse/</loc>
+        <lastmod>2026-07-12T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.74</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/himchistka-salona-yug-moskvy/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://luxautospa.ru/himchistka-salona-avto-moskva/</loc>
+        <lastmod>2026-07-21T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.78</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/himchistka-salona-avto-yug-moskvy/</loc>
+        <lastmod>2026-07-21T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.76</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/restavraciya-kozhi-avtomobilya-moskva/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://luxautospa.ru/pokraska-kozhi-avtomobilya-moskva/</loc>
+        <lastmod>2026-07-21T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.76</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/remont-kozhi-sideniy-avtomobilya-moskva/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.78</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/pereshiv-rulya-moskva/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.76</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/pereshiv-sideniy-moskva/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.76</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/steering-wheel-reupholstery/</loc>
+        <lastmod>2026-03-23T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- <url>
+        <loc>https://luxautospa.ru/services/restoration/</loc>
+        <lastmod>2026-03-07T10:30:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://avatars.mds.yandex.net/get-altay/15251163/2a0000019782d683c39a7c24bec3cdf294da/XXXL</image:loc>
+            <image:title>Реставрация салона автомобиля</image:title>
+            <image:caption>Реставрация кожи салона</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/services/wheel-painting/</loc>
+        <lastmod>2026-03-04T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url> -->
+
+    <!-- Статьи -->
+    <!-- <url>
+        <loc>https://luxautospa.ru/articles/</loc>
+        <lastmod>2026-03-08T10:30:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url> -->
+
+    <url>
+        <loc>https://luxautospa.ru/articles/restoration-leather-interior/</loc>
+        <lastmod>2026-03-08T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://avatars.mds.yandex.net/get-altay/15251163/2a0000019782d683c39a7c24bec3cdf294da/XXXL</image:loc>
+            <image:title>Восстановление кожи салона</image:title>
+            <image:caption>Статья о восстановлении кожи салона автомобиля</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://avatars.mds.yandex.net/get-altay/15993332/2a000001977a315516f6ad19e1755b591a6a/XXXL</image:loc>
+            <image:title>Пример реставрации кожи - до</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://avatars.mds.yandex.net/get-altay/16866637/2a000001977a2b5141f9f2830ddd66334681/XXXL</image:loc>
+            <image:title>Пример реставрации кожи - после</image:title>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/polishing-tips/</loc>
+        <lastmod>2026-02-20T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/ceiling-restoration/</loc>
+        <lastmod>2026-04-26T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/interior-cleaning-odor-removal/</loc>
+        <lastmod>2026-07-08T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/after/top_after.png</image:loc>
+            <image:title>Химчистка салона и удаление запаха</image:title>
+            <image:caption>Химчистка салона автомобиля, потолка и сидений с удалением запаха</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/lokalnaya-pokraska-avto-moskva/</loc>
+        <lastmod>2026-07-08T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/gallery/4.png</image:loc>
+            <image:title>Локальная покраска авто в Москве</image:title>
+            <image:caption>Локальная покраска, кузовной ремонт и подбор цвета автомобиля</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/polirovka-avtomobilya-moskva/</loc>
+        <lastmod>2026-07-08T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/after/polirovka.png</image:loc>
+            <image:title>Полировка автомобиля в Москве</image:title>
+            <image:caption>Полировка автомобиля, удаление царапин и оценка ремонта по фото</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/kak-ubrat-carapinu-na-bampere-avtomobilya/</loc>
+        <lastmod>2026-07-09T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/gallery/1.png</image:loc>
+            <image:title>Как убрать царапину на бампере автомобиля</image:title>
+            <image:caption>Локальный ремонт и покраска бампера автомобиля</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/kogda-nuzhna-lokalnaya-pokraska-avto-a-kogda-dostatochno-polirovki/</loc>
+        <lastmod>2026-07-09T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/after/polirovka.png</image:loc>
+            <image:title>Когда нужна локальная покраска авто</image:title>
+            <image:caption>Сравнение локальной покраски и полировки автомобиля</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/skolko-stoit-pokrasit-bamper-v-moskve/</loc>
+        <lastmod>2026-07-09T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/gallery/4.png</image:loc>
+            <image:title>Сколько стоит покрасить бампер в Москве</image:title>
+            <image:caption>Стоимость покраски бампера и локального ремонта в Москве</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/chto-delat-esli-pocarapali-mashinu-vo-dvore/</loc>
+        <lastmod>2026-07-09T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/gallery/1.png</image:loc>
+            <image:title>Что делать, если поцарапали машину во дворе</image:title>
+            <image:caption>Порядок действий после дворового повреждения автомобиля</image:caption>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://luxautospa.ru/articles/mozhno-li-ubrat-carapinu-na-avto-bez-pokraski/</loc>
+        <lastmod>2026-07-21T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.74</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/lokalnaya-pokraska-ili-polirovka-chto-vybrat-pri-carapinah/</loc>
+        <lastmod>2026-07-21T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.72</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/lokalnaya-pokraska-ili-polnaya-pokraska-detali-chto-vybrat/</loc>
+        <lastmod>2026-07-09T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/gallery/4.png</image:loc>
+            <image:title>Локальная покраска или полная покраска детали</image:title>
+            <image:caption>Как выбрать между локальным и полным окрасом детали</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/kak-ubrat-skoly-na-kuzove-avtomobilya/</loc>
+        <lastmod>2026-07-09T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/gallery/1.png</image:loc>
+            <image:title>Как убрать сколы на кузове автомобиля</image:title>
+            <image:caption>Локальное восстановление сколов на кузове автомобиля</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/mozhno-li-ubrat-carapiny-bez-pokraski/</loc>
+        <lastmod>2026-07-09T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/after/polirovka.png</image:loc>
+            <image:title>Можно ли убрать царапины без покраски</image:title>
+            <image:caption>Когда царапины на автомобиле можно убрать без покраски</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/kak-podgotovit-avtomobil-k-lokalnoy-pokraske/</loc>
+        <lastmod>2026-07-09T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/gallery/4.png</image:loc>
+            <image:title>Как подготовить автомобиль к локальной покраске</image:title>
+            <image:caption>Подготовка автомобиля к локальной покраске и оценке по фото</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Галерея
+    <url>
+        <loc>https://luxautospa.ru/gallery/</loc>
+        <lastmod>2026-03-08T10:30:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/gallery/polishing/</loc>
+        <lastmod>2026-03-01T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+        <image:image>
+            <image:loc>https://avatars.mds.yandex.net/get-sprav-products/2893106/2a00000190cea75ec9448d9c325a2aa48611/XXXL</image:loc>
+            <image:title>Полировка кузова</image:title>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/gallery/chemdry/</loc>
+        <lastmod>2026-03-05T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+        <image:image>
+            <image:loc>https://avatars.mds.yandex.net/get-sprav-products/2791887/2a00000191fed7ae8c8bae9808cf3bf50d87/XXXL</image:loc>
+            <image:title>Химчистка салона</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://avatars.mds.yandex.net/get-sprav-products/10253960/2a0000018fc3c32c0ec95d68c5dde2212231/XXXL</image:loc>
+            <image:title>Химчистка салона пример</image:title>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/gallery/restoration/</loc>
+        <lastmod>2026-03-07T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+        <image:image>
+            <image:loc>https://avatars.mds.yandex.net/get-altay/15251163/2a0000019782d683c39a7c24bec3cdf294da/XXXL</image:loc>
+            <image:title>Реставрация салона</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://avatars.mds.yandex.net/get-altay/15993332/2a000001977a315516f6ad19e1755b591a6a/XXXL</image:loc>
+            <image:title>Реставрация кожи до</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://avatars.mds.yandex.net/get-altay/16866637/2a000001977a2b5141f9f2830ddd66334681/XXXL</image:loc>
+            <image:title>Реставрация кожи после</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://avatars.mds.yandex.net/get-altay/16451045/2a000001973c2cb4f02f984a465c234ae497/XXXL</image:loc>
+            <image:title>Перешивка руля</image:title>
+        </image:image>
+    </url> -->
+
+    <!-- Отзывы -->
+    <!-- <url>
+        <loc>https://luxautospa.ru/reviews/</loc>
+        <lastmod>2026-03-08T10:30:00+03:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url> -->
+
+    <!-- Контакты -->
+    <!-- <url>
+        <loc>https://luxautospa.ru/contacts/</loc>
+        <lastmod>2026-03-08T10:30:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>  -->
+
+    <!-- Политика конфиденциальности -->
+    <url>
+        <loc>https://luxautospa.ru/articles/kogda-nuzhna-polirovka-avtomobilya-i-kakoy-rezultat-ona-daet/</loc>
+        <lastmod>2026-07-10T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/after/polirovka.png</image:loc>
+            <image:title>РљРѕРіРґР° РЅСѓР¶РЅР° РїРѕР»РёСЂРѕРІРєР° Р°РІС‚РѕРјРѕР±РёР»СЏ</image:title>
+            <image:caption>РљРѕРіРґР° РїРѕР»РёСЂРѕРІРєР° Р°РІС‚Рѕ РґР°РµС‚ Р·Р°РјРµС‚РЅС‹Р№ СЂРµР·СѓР»СЊС‚Р°С‚</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/vosstanovitelnaya-polirovka-kuzova-chem-otlichaetsya-ot-obychnoy/</loc>
+        <lastmod>2026-07-10T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/after/polirovka.png</image:loc>
+            <image:title>Р’РѕСЃСЃС‚Р°РЅРѕРІРёС‚РµР»СЊРЅР°СЏ РїРѕР»РёСЂРѕРІРєР° РєСѓР·РѕРІР°</image:title>
+            <image:caption>Р§РµРј РѕС‚Р»РёС‡Р°РµС‚СЃСЏ РІРѕСЃСЃС‚Р°РЅРѕРІРёС‚РµР»СЊРЅР°СЏ РїРѕР»РёСЂРѕРІРєР° РєСѓР·РѕРІР° РѕС‚ РѕР±С‹С‡РЅРѕР№</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/mozhno-li-ubrat-carapiny-na-kuzove-polirovkoy/</loc>
+        <lastmod>2026-07-10T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/after/polirovka.png</image:loc>
+            <image:title>РњРѕР¶РЅРѕ Р»Рё СѓР±СЂР°С‚СЊ С†Р°СЂР°РїРёРЅС‹ РЅР° РєСѓР·РѕРІРµ РїРѕР»РёСЂРѕРІРєРѕР№</image:title>
+            <image:caption>РЈРґР°Р»РµРЅРёРµ С†Р°СЂР°РїРёРЅ РїРѕР»РёСЂРѕРІРєРѕР№ РЅР° Р°РІС‚РѕРјРѕР±РёР»Рµ</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/polirovka-avtomobilya-posle-zimy-zachem-delat-vesnoy/</loc>
+        <lastmod>2026-07-10T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/after/polirovka.png</image:loc>
+            <image:title>РџРѕР»РёСЂРѕРІРєР° Р°РІС‚РѕРјРѕР±РёР»СЏ РїРѕСЃР»Рµ Р·РёРјС‹</image:title>
+            <image:caption>РџРѕР»РёСЂРѕРІРєР° РєСѓР·РѕРІР° РїРѕСЃР»Рµ СЂРµР°РіРµРЅС‚РѕРІ Рё Р·РёРјРЅРµР№ СЌРєСЃРїР»СѓР°С‚Р°С†РёРё</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/polirovka-avtomobilya-pered-prodazhey-kak-uluchshit-vneshniy-vid-mashiny/</loc>
+        <lastmod>2026-07-10T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/after/polirovka.png</image:loc>
+            <image:title>РџРѕР»РёСЂРѕРІРєР° Р°РІС‚Рѕ РїРµСЂРµРґ РїСЂРѕРґР°Р¶РµР№</image:title>
+            <image:caption>РџРѕРґРіРѕС‚РѕРІРєР° Р°РІС‚Рѕ Рє РїСЂРѕРґР°Р¶Рµ СЃ РїРѕР»РёСЂРѕРІРєРѕР№</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/polirovka-avtomobilya-glyancevaya-vosstanovitelnaya-kosmeticheskaya-v-chem-raznica/</loc>
+        <lastmod>2026-07-10T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://luxautospa.ru/assets/images/after/polirovka.png</image:loc>
+            <image:title>РџРѕР»РёСЂРѕРІРєР° Р°РІС‚РѕРјРѕР±РёР»СЏ: РіР»СЏРЅС†РµРІР°СЏ, РІРѕСЃСЃС‚Р°РЅРѕРІРёС‚РµР»СЊРЅР°СЏ, РєРѕСЃРјРµС‚РёС‡РµСЃРєР°СЏ</image:title>
+            <image:caption>Р’ С‡РµРј СЂР°Р·РЅРёС†Р° РјРµР¶РґСѓ РіР»СЏРЅС†РµРІРѕР№, РІРѕСЃСЃС‚Р°РЅРѕРІРёС‚РµР»СЊРЅРѕР№ Рё РєРѕСЃРјРµС‚РёС‡РµСЃРєРѕР№ РїРѕР»РёСЂРѕРІРєРѕР№ Р°РІС‚РѕРјРѕР±РёР»СЏ</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/himchistka-salona-avto-kashirskoe-shosse/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.72</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/himchistka-salona-avtomobilya-posle-pokupki/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.72</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/kak-ubrat-zapah-iz-salona-avtomobilya/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.72</priority>
+    </url>
+    <url>
+        <loc>https://luxautospa.ru/articles/himchistka-salona-avtomobilya-chto-vhodit-v-uslugu/</loc>
+        <lastmod>2026-07-21T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.72</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/himchistka-salona-posle-pokupki-avtomobilya/</loc>
+        <lastmod>2026-07-21T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.72</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/himchistka-sideniy-avtomobilya-kogda-dostatochno-chistki-sideniy/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.72</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/himchistka-potolka-avtomobilya-pochemu-nelzya-delat-neakkuratno/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.72</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/kak-vosstanovit-potertuyu-kozhu-na-sidene-avtomobilya/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/remont-lopin-na-kozhanom-sidene-avto/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/restavraciya-kozhi-ili-pereshiv-sidenya-chto-vybrat/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/kogda-nuzhen-pereshiv-rulya/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.68</priority>
+    </url>
+    <url>
+        <loc>https://luxautospa.ru/articles/pokraska-kozhi-avtomobilya-kogda-pomogaet/</loc>
+        <lastmod>2026-07-21T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.68</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/polirovka-far-avtomobilya-kogda-nuzhna-i-skolko-derzhitsya-rezultat/</loc>
+        <lastmod>2026-07-21T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/gde-sdelat-deteyling-na-yuge-moskvy/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.68</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/deteyling-ryadom-s-domodedovskoy/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.66</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/deteyling-ryadom-s-orehovo/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.66</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/articles/deteyling-v-vidnom-i-ryadom-s-mkad/</loc>
+        <lastmod>2026-07-11T12:00:00+03:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.66</priority>
+    </url>
+
+    <url>
+        <loc>https://luxautospa.ru/privacy-policy/</loc>
+        <lastmod>2026-01-01T10:30:00+03:00</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+
+    <!-- Пользовательское соглашение -->
+    <url>
+        <loc>https://luxautospa.ru/user-agreement/</loc>
+        <lastmod>2026-01-01T10:30:00+03:00</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+
+</urlset>

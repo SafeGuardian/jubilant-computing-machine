@@ -1,0 +1,1475 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxAutoSpa | Детейлинг-центр в Москве</title>
+    <meta name="description" content="Детейлинг, химчистка, полировка, покраска и восстановление салона в Москве. Удобная запись, понятные цены, маршрут и быстрый контакт.">
+    <meta name="keywords" content="детейлинг Москва, химчистка салона, полировка кузова, керамика, покраска авто, LuxAutoSpa">
+    <meta name="theme-color" content="#101113">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="LuxAutoSpa | Премиальный детейлинг в Москве">
+    <meta property="og:description" content="Красивый результат, понятный сервис и быстрая запись на удобное время.">
+    <meta property="og:url" content="https://luxautospa.ru/">
+    <meta property="og:image" content="https://luxautospa.ru/assets/images/gallery/1.png">
+    <link rel="preload" href="/assets/vendor/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="/assets/vendor/fontawesome/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="/assets/vendor/fonts/fonts.css">
+        <link rel="stylesheet" href="/assets/vendor/fontawesome/css/all.min.css">
+    </noscript>
+    <script>
+        (function () {
+            let metrikaLoaded = false;
+
+            function loadMetrika() {
+                if (metrikaLoaded) {
+                    return;
+                }
+
+                metrikaLoaded = true;
+                (function (m, e, t, r, i, k, a) {
+                    m[i] = m[i] || function () {
+                        (m[i].a = m[i].a || []).push(arguments);
+                    };
+                    m[i].l = 1 * new Date();
+                    k = e.createElement(t);
+                    a = e.getElementsByTagName(t)[0];
+                    k.async = 1;
+                    k.src = r;
+                    a.parentNode.insertBefore(k, a);
+                })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+                ym(107214723, "init", {
+                    clickmap: true,
+                    trackLinks: true,
+                    accurateTrackBounce: true
+                });
+            }
+
+            ["pointerdown", "keydown", "touchstart", "scroll"].forEach(function (eventName) {
+                window.addEventListener(eventName, loadMetrika, { once: true, passive: true });
+            });
+
+            window.addEventListener("load", function () {
+                if ("requestIdleCallback" in window) {
+                    requestIdleCallback(loadMetrika, { timeout: 5000 });
+                } else {
+                    setTimeout(loadMetrika, 5000);
+                }
+            });
+        })();
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "AutoRepair",
+            "name": "LuxAutoSpa",
+            "image": "https://luxautospa.ru/assets/images/gallery/1.png",
+            "telephone": "+7-963-694-15-15",
+            "url": "https://luxautospa.ru/",
+            "priceRange": "₽₽",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Каширское шоссе, 23-й километр, вл1с2",
+                "addressLocality": "Ленинский городской округ",
+                "addressRegion": "Московская область",
+                "addressCountry": "RU"
+            },
+            "openingHours": "Mo-Su 10:00-20:00",
+            "sameAs": [
+                "https://yandex.ru/maps/?ll=37.743638%2C55.588394&rtd=0&rtext=~55.588394%2C37.743638&rtt=auto&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D214010422076&start_navigation=true&z=14&from=mapframe",
+                "https://t.me/luxautospa"
+            ]
+        }
+    </script>
+    <style>
+        :root {
+            --bg: #101113;
+            --bg-soft: #16181c;
+            --card: rgba(22, 24, 28, 0.86);
+            --line: rgba(255, 255, 255, 0.09);
+            --text: #f5f1e8;
+            --muted: #b7b0a1;
+            --gold: #d6a65f;
+            --gold-strong: #f1c27a;
+            --green: #1fb56a;
+            --shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+            --radius-xl: 32px;
+            --radius-lg: 24px;
+            --radius-md: 18px;
+            --container: 1500px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Manrope", sans-serif;
+            background:
+                radial-gradient(circle at top left, rgba(214, 166, 95, 0.16), transparent 28%),
+                radial-gradient(circle at 85% 15%, rgba(214, 166, 95, 0.08), transparent 22%),
+                linear-gradient(180deg, #151719 0%, #101113 35%, #0c0d10 100%);
+            color: var(--text);
+            line-height: 1.55;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+        }
+
+        .progressive-image {
+            background:
+                linear-gradient(135deg, rgba(214, 166, 95, 0.12), rgba(255, 255, 255, 0.04)),
+                #1b1d21;
+            filter: blur(0);
+            transition: opacity 0.35s ease;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button,
+        input {
+            font: inherit;
+        }
+
+        .container {
+            width: min(var(--container), calc(100% - 32px));
+            margin: 0 auto;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 16px;
+            border: 1px solid rgba(214, 166, 95, 0.25);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.03);
+            color: var(--gold-strong);
+            font-size: 0.92rem;
+            letter-spacing: 0.04em;
+        }
+
+        .section {
+            padding: 88px 0;
+        }
+
+        .section-heading {
+            max-width: 720px;
+            margin-bottom: 42px;
+        }
+
+        .section-heading h2 {
+            font-family: "Cormorant Garamond", serif;
+            font-size: clamp(2.4rem, 4vw, 4rem);
+            line-height: 0.95;
+            letter-spacing: -0.03em;
+            margin-top: 18px;
+        }
+
+        .section-heading p {
+            margin-top: 18px;
+            color: var(--muted);
+            font-size: 1.05rem;
+        }
+
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: blur(18px);
+            background: rgba(10, 11, 13, 0.7);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .site-header .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+            min-height: 84px;
+        }
+
+        .brand {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            min-width: 0;
+        }
+
+        .brand-name {
+            font-weight: 800;
+            font-size: 1.1rem;
+            letter-spacing: 0.18em;
+        }
+
+        .brand-name span {
+            color: var(--gold-strong);
+        }
+
+        .brand-note {
+            color: var(--muted);
+            font-size: 0.82rem;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: nowrap;
+            justify-content: flex-end;
+            min-width: auto;
+            margin-left: auto;
+            flex: 0 0 auto;
+        }
+
+        .header-phone {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 16px;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.03);
+            font-weight: 600;
+            min-width: 45px;
+            flex: 0 0 auto;
+        }
+
+        .header-phone i {
+            color: var(--gold-strong);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            min-height: 54px;
+            padding: 0 24px;
+            border: 0;
+            border-radius: 999px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+            cursor: pointer;
+            font-weight: 700;
+            text-align: center;
+            white-space: nowrap;
+            flex: 0 0 auto;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold-strong), var(--gold));
+            color: #141313;
+            box-shadow: 0 16px 36px rgba(214, 166, 95, 0.22);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--text);
+            border: 1px solid var(--line);
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #29d971, #1ba75b);
+            color: #fff;
+            box-shadow: 0 16px 36px rgba(31, 181, 106, 0.2);
+        }
+
+        .hero {
+            padding: 42px 0 64px;
+        }
+
+        .hero-shell {
+            position: relative;
+            overflow: hidden;
+            padding: 42px;
+            border-radius: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            background:
+                linear-gradient(135deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.015)),
+                rgba(12, 13, 16, 0.78);
+            box-shadow: var(--shadow);
+        }
+
+        .hero-shell::before {
+            content: "";
+            position: absolute;
+            inset: -20% auto auto -8%;
+            width: 320px;
+            height: 320px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(214, 166, 95, 0.2), transparent 65%);
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+            gap: 34px;
+            align-items: center;
+        }
+
+        .hero-copy h1 {
+            margin-top: 18px;
+            font-family: "Cormorant Garamond", serif;
+            font-size: clamp(3.2rem, 7vw, 6rem);
+            line-height: 0.88;
+            letter-spacing: -0.045em;
+            max-width: 15ch;
+        }
+
+        .hero-copy p {
+            max-width: 620px;
+            margin-top: 22px;
+            color: var(--muted);
+            font-size: 1.08rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 28px;
+            align-items: stretch;
+        }
+
+        .hero-actions .btn {
+            min-width: 206px;
+        }
+
+        .hero-points {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 34px;
+        }
+
+        .hero-point {
+            padding: 18px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            background: rgba(255, 255, 255, 0.025);
+        }
+
+        .hero-point strong {
+            display: block;
+            color: var(--gold-strong);
+            font-size: 1.6rem;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .hero-point span {
+            color: var(--muted);
+            font-size: 0.94rem;
+        }
+
+        .hero-visual {
+            display: grid;
+            gap: 16px;
+        }
+
+        .hero-main-card {
+            position: relative;
+            min-height: 530px;
+            border-radius: 30px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            background: #1b1d21;
+        }
+
+        .hero-main-card img {
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-main-card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(16, 17, 19, 0.04), rgba(16, 17, 19, 0.5));
+        }
+
+        .hero-badge-card {
+            position: absolute;
+            left: 22px;
+            right: 22px;
+            bottom: 22px;
+            display: grid;
+            gap: 12px;
+            padding: 18px;
+            border-radius: 24px;
+            background: rgba(12, 13, 16, 0.76);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(16px);
+            z-index: 1;
+        }
+
+        .hero-badge-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .hero-rating {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text);
+            font-weight: 700;
+        }
+
+        .hero-rating i {
+            color: #ffd45a;
+        }
+
+        .hero-badge-card p {
+            color: var(--muted);
+            font-size: 0.94rem;
+        }
+
+        .hero-thumbs {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .hero-thumb {
+            overflow: hidden;
+            min-height: 150px;
+            border-radius: 22px;
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            background: #1b1d21;
+        }
+
+        .hero-thumb img {
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .quick-strip {
+            margin-top: 18px;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .quick-card {
+            padding: 18px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--line);
+        }
+
+        .quick-card i {
+            color: var(--gold-strong);
+            margin-bottom: 12px;
+            font-size: 1.2rem;
+        }
+
+        .quick-card strong {
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .quick-card span {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .services-grid,
+        .proof-grid,
+        .reviews-grid,
+        .steps-grid {
+            display: grid;
+            gap: 18px;
+        }
+
+        .services-grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .service-card {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            padding: 26px;
+            border-radius: 28px;
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            background:
+                linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.015)),
+                rgba(14, 15, 18, 0.72);
+            box-shadow: 0 10px 36px rgba(0, 0, 0, 0.16);
+        }
+
+        .service-icon {
+            width: 58px;
+            height: 58px;
+            display: grid;
+            place-items: center;
+            border-radius: 18px;
+            background: rgba(214, 166, 95, 0.12);
+            color: var(--gold-strong);
+            font-size: 1.35rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.28rem;
+        }
+
+        .service-card p {
+            color: var(--muted);
+        }
+
+        .service-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            margin-top: auto;
+            padding-top: 8px;
+        }
+
+        .service-price {
+            color: var(--gold-strong);
+            font-size: 1.26rem;
+            font-weight: 800;
+        }
+
+        .service-card .btn {
+            width: 100%;
+        }
+
+        .highlight {
+            display: grid;
+            grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+            gap: 24px;
+            align-items: stretch;
+        }
+
+        .highlight-card,
+        .contact-card,
+        .quote-card,
+        .proof-card,
+        .review-card,
+        .step-card {
+            border-radius: var(--radius-xl);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            background: var(--card);
+            box-shadow: var(--shadow);
+        }
+
+        .highlight-card {
+            overflow: hidden;
+            min-height: 460px;
+            background: #1b1d21;
+        }
+
+        .highlight-card img {
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .quote-card {
+            padding: 34px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .quote-card h3 {
+            font-family: "Cormorant Garamond", serif;
+            font-size: clamp(2.2rem, 4vw, 3.4rem);
+            line-height: 0.95;
+        }
+
+        .quote-card p,
+        .quote-card li {
+            color: var(--muted);
+        }
+
+        .quote-list {
+            display: grid;
+            gap: 12px;
+        }
+
+        .quote-list li {
+            list-style: none;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .quote-list i {
+            color: var(--gold-strong);
+            margin-top: 4px;
+        }
+
+        .proof-grid {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        .proof-card {
+            padding: 24px;
+        }
+
+        .proof-card strong {
+            display: block;
+            margin-bottom: 10px;
+            font-size: 1.06rem;
+        }
+
+        .proof-card p {
+            color: var(--muted);
+            font-size: 0.96rem;
+        }
+
+        .steps-grid {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        .step-card {
+            padding: 26px;
+        }
+
+        .step-number {
+            width: 42px;
+            height: 42px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 18px;
+            border-radius: 50%;
+            background: rgba(214, 166, 95, 0.14);
+            color: var(--gold-strong);
+            font-weight: 800;
+        }
+
+        .step-card p {
+            color: var(--muted);
+            margin-top: 8px;
+        }
+
+        .reviews-grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .review-card {
+            padding: 26px;
+        }
+
+        .review-stars {
+            color: #ffd45a;
+            margin-bottom: 14px;
+        }
+
+        .review-card p {
+            color: var(--muted);
+        }
+
+        .review-author {
+            margin-top: 18px;
+            padding-top: 18px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            font-size: 0.94rem;
+        }
+
+        .review-author strong {
+            color: var(--text);
+        }
+
+        .cta-band {
+            padding: 36px;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            gap: 24px;
+            align-items: center;
+            border-radius: 34px;
+            background:
+                radial-gradient(circle at top right, rgba(214, 166, 95, 0.22), transparent 28%),
+                linear-gradient(135deg, rgba(214, 166, 95, 0.14), rgba(255, 255, 255, 0.04)),
+                rgba(18, 19, 22, 0.95);
+            border: 1px solid rgba(214, 166, 95, 0.24);
+        }
+
+        .cta-band h3 {
+            font-family: "Cormorant Garamond", serif;
+            font-size: clamp(2rem, 4vw, 3.1rem);
+            line-height: 0.95;
+        }
+
+        .cta-band p {
+            margin-top: 12px;
+            color: var(--muted);
+            max-width: 640px;
+        }
+
+        .cta-band .hero-actions {
+            margin-top: 0;
+            justify-content: flex-end;
+        }
+
+        .contacts-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+            gap: 22px;
+        }
+
+        .contact-card {
+            padding: 30px;
+        }
+
+        .contact-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        .contact-list {
+            display: grid;
+            gap: 16px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+            color: var(--muted);
+        }
+
+        .contact-item i {
+            width: 18px;
+            margin-top: 5px;
+            color: var(--gold-strong);
+        }
+
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 26px;
+        }
+
+        .contact-map {
+            overflow: hidden;
+            min-height: 100%;
+            border-radius: var(--radius-xl);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: var(--shadow);
+        }
+
+        .contact-map iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 520px;
+            border: 0;
+        }
+
+        .lead-card {
+            margin-top: 22px;
+            padding: 20px;
+            border-radius: 24px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+        }
+
+        .lead-card form {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr)) auto;
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .field {
+            min-height: 52px;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            background: rgba(255, 255, 255, 0.03);
+            color: var(--text);
+            padding: 0 16px;
+        }
+
+        .field::placeholder {
+            color: #918a7a;
+        }
+
+        .site-footer {
+            padding: 32px 0 110px;
+            color: #9f998c;
+            font-size: 0.95rem;
+        }
+
+        .footer-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 18px;
+            flex-wrap: wrap;
+            padding-top: 22px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .floating-cta {
+            position: fixed;
+            right: 18px;
+            bottom: 92px;
+            z-index: 40;
+            display: grid;
+            gap: 10px;
+        }
+
+        .floating-cta a {
+            width: 58px;
+            height: 58px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            color: #fff;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+        }
+
+        .floating-cta .wa {
+            background: #1fb56a;
+        }
+
+        .floating-cta .call {
+            background: #20242a;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .mobile-bar {
+            position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 45;
+            display: none;
+            gap: 10px;
+            padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+            background: rgba(9, 10, 12, 0.92);
+            backdrop-filter: blur(18px);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .mobile-bar .btn {
+            flex: 1;
+            min-height: 50px;
+            padding: 0 14px;
+            font-size: 0.94rem;
+        }
+
+        @media (max-width: 1080px) {
+            .hero-grid,
+            .highlight,
+            .contacts-grid,
+            .cta-band {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid,
+            .proof-grid,
+            .steps-grid,
+            .reviews-grid,
+            .quick-strip {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .hero-main-card {
+                min-height: 440px;
+            }
+
+            .cta-band .hero-actions {
+                justify-content: flex-start;
+            }
+        }
+
+        @media (max-width: 760px) {
+            .section {
+                padding: 72px 0;
+            }
+
+            .site-header .container,
+            .header-actions {
+                gap: 10px;
+            }
+
+            .header-phone span,
+            .header-actions .btn span {
+                display: none;
+            }
+
+            .header-actions {
+                min-width: auto;
+            }
+
+            .hero {
+                padding-top: 24px;
+            }
+
+            .hero-shell {
+                padding: 24px;
+                border-radius: 28px;
+            }
+
+            .hero-copy h1 {
+                max-width: none;
+            }
+
+            .hero-points,
+            .services-grid,
+            .proof-grid,
+            .steps-grid,
+            .reviews-grid,
+            .quick-strip,
+            .hero-thumbs {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-main-card {
+                min-height: 320px;
+            }
+
+            .lead-card form {
+                grid-template-columns: 1fr;
+            }
+
+            .floating-cta {
+                display: none;
+            }
+
+            .mobile-bar {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a href="#top" class="brand" aria-label="LuxAutoSpa">
+                <div class="brand-name">LUX<span>AUTO</span>SPA</div>
+                <div class="brand-note">Детейлинг-центр в Москве</div>
+            </a>
+            <div class="header-actions">
+                <a class="header-phone" href="tel:+79636941515" aria-label="Позвонить в LuxAutoSpa по номеру +7 (963) 694-15-15">
+                    <i class="fas fa-phone"></i>
+                    <span>+7 (963) 694-15-15</span>
+                </a>
+                <a class="btn btn-primary" href="/appointment" aria-label="Открыть страницу записи в LuxAutoSpa">
+                    <i class="fas fa-calendar-check"></i>
+                    <span>Записаться</span>
+                </a>
+            </div>
+        </div>
+    </header>
+    <div class="keywords-h" style="display:none;">
+        LuxAutoSpa — это детейлинг Москва, детейлинг автомобиля Москва, детейлинг центр Москва, студия детейлинга Москва, детейлинг авто и детейлинг автомобиля для тех, кто ценит качество, аккуратность и результат. Мы работаем как автоателье Москва и автодетейлинг Москва, предлагая полный спектр услуг по уходу за кузовом и салоном.
+        Если вам нужна полировка автомобиля в Москве, полировка автомобиля, полировка авто в Москве, полировка авто, полировка кузова в Москве, полировка кузова автомобиля, полировка машины, профессиональная полировка авто, восстановительная полировка кузова, абразивная полировка авто, полировка царапин на авто, полировка лакокрасочного покрытия, полировка черного автомобиля или предпродажная полировка авто, в LuxAutoSpa подберут подходящее решение под состояние автомобиля и желаемый результат.
+        Для защиты кузова мы предлагаем керамика на авто Москва, керамическое покрытие авто, покрытие авто керамикой, защитное покрытие кузова, защита кузова автомобиля, нанесение керамики на авто, жидкое стекло для авто Москва и антидождь на авто. Такие услуги помогают сохранить блеск, облегчить уход и продлить эффект после детейлинга.
+        Также у нас доступна химчистка автомобиля в Москве, химчистка автомобиля, химчистка авто, химчистка салона автомобиля, химчистка салона авто Москва, глубокая химчистка салона, профессиональная химчистка авто, химчистка сидений автомобиля, химчистка потолка автомобиля, удаление запахов в автомобиле и озонация салона автомобиля. Это удобный способ вернуть интерьеру свежесть, чистоту и комфорт.
+        Если нужен ремонт интерьера, мы выполняем восстановление салона автомобиля, реставрация салона автомобиля, ремонт салона авто, восстановление интерьера автомобиля, обновление салона автомобиля, восстановление пластика салона, реставрация элементов салона и перетяжка элементов салона. Отдельное направление — восстановление кожи салона, реставрация кожи автомобиля, ремонт кожаного салона, покраска кожи салона автомобиля, восстановление кожаных сидений, ремонт кожи сидений автомобиля, реставрация кожаного руля, восстановление кожи руля и удаление потертостей на коже авто.
+        Для тех, кому важны детали, доступны перешив руля Москва, перешив руля, перетяжка руля кожей, перетяжка руля Москва, реставрация руля автомобиля и восстановление руля авто. По кузовным работам мы предлагаем покраска автомобиля Москва, покраска авто, малярка авто Москва, малярные работы авто, локальная покраска автомобиля, покраска деталей автомобиля, покраска бампера Москва, покраска крыла автомобиля, покраска двери автомобиля, кузовной ремонт и покраска, устранение сколов и царапин и ремонт ЛКП автомобиля.
+        Дополнительно доступны полировка фар Москва, полировка фар, восстановление фар автомобиля, полировка стекол автомобиля, полировка лобового стекла и восстановление прозрачности фар. Если вы ищете, где записаться на детейлинг, нужен детейлинг рядом, детейлинг рядом со мной, детейлинг Каширское шоссе, детейлинг юг Москвы, детейлинг Московская область, премиальный детейлинг Москва или лучший детейлинг Москва, LuxAutoSpa поможет быстро выбрать услугу и записаться на удобное время.
+    </div>
+    <main id="top">
+        <section class="hero">
+            <div class="container">
+                <div class="hero-shell">
+                    <div class="hero-grid">
+                        <div class="hero-copy">
+                            <div class="eyebrow">
+                                <i class="fas fa-star"></i>
+                                4.9 на Яндекс Картах • 187 отзывов
+                            </div>
+                            <h1>Вернём вашему автомобилю чистый, свежий и дорогой вид</h1>
+                            <p>Если хочется снова получать удовольствие от салона, кузова и общего впечатления от машины, мы поможем. Аккуратный детейлинг, химчистка, полировка и восстановление без лишней суеты.</p>
+                            <div class="hero-actions">
+                                <a class="btn btn-primary" href="/appointment">
+                                    <i class="fas fa-calendar-check"></i>
+                                    Записаться
+                                </a>
+                                <a class="btn btn-whatsapp" href="https://wa.me/79636941515?text=Здравствуйте!%20Хочу%20записаться%20на%20детейлинг" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-whatsapp"></i>
+                                    WhatsApp
+                                </a>
+                            </div>
+                            <div class="hero-points">
+                                <div class="hero-point">
+                                    <strong>10 лет</strong>
+                                    <span>практического опыта в детейлинге и восстановлении</span>
+                                </div>
+                                <div class="hero-point">
+                                    <strong>&gt;500</strong>
+                                    <span>автомобилей с заметным визуальным результатом</span>
+                                </div>
+                                <div class="hero-point">
+                                    <strong>1 день</strong>
+                                    <span>на многие популярные работы и удобную запись</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="hero-visual">
+                            <div class="hero-main-card">
+                                <img
+                                    src="/assets/images/optimized/gallery/1-480.jpg"
+                                    srcset="/assets/images/optimized/gallery/1-480.jpg 480w, /assets/images/optimized/gallery/1-960.jpg 960w, /assets/images/gallery/1.png 1264w"
+                                    sizes="(max-width: 1080px) 100vw, 50vw"
+                                    width="1264"
+                                    height="843"
+                                    alt="Результат детейлинга автомобиля"
+                                    fetchpriority="high"
+                                    decoding="async"
+                                    onerror="this.src='https://via.placeholder.com/1200x900/1b1d21/f5f1e8?text=LuxAutoSpa';"
+                                >
+                                <div class="hero-badge-card">
+                                    <div class="hero-badge-top">
+                                        <div class="hero-rating">
+                                            <i class="fas fa-star"></i>
+                                            <span>Понятная запись, честная консультация и удобный приезд</span>
+                                        </div>
+                                        <a class="btn btn-secondary" href="https://yandex.ru/maps/?ll=37.743638%2C55.588394&rtd=0&rtext=~55.588394%2C37.743638&rtt=auto&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D214010422076&start_navigation=true&z=14&from=mapframe" target="_blank" rel="noopener noreferrer">Построить маршрут</a>
+                                    </div>
+                                    <p>Вы заранее понимаете, как записаться, куда ехать и какой результат получить. Дальше остаётся только выбрать удобное время.</p>
+                                </div>
+                            </div>
+                            <div class="hero-thumbs">
+                                <div class="hero-thumb"><img class="progressive-image" src="/assets/images/optimized/gallery/2-480.jpg" data-full-src="/assets/images/optimized/gallery/2-960.jpg" width="1264" height="843" alt="Процесс работы" loading="lazy" decoding="async" onerror="this.src='https://via.placeholder.com/800x600/1b1d21/f5f1e8?text=Detailing';"></div>
+                                <div class="hero-thumb"><img class="progressive-image" src="/assets/images/optimized/gallery/3-480.jpg" data-full-src="/assets/images/optimized/gallery/3-960.jpg" width="1264" height="848" alt="Интерьер автомобиля после химчистки" loading="lazy" decoding="async" onerror="this.src='https://via.placeholder.com/800x600/1b1d21/f5f1e8?text=Interior';"></div>
+                                <div class="hero-thumb"><img class="progressive-image" src="/assets/images/optimized/gallery/4-480.jpg" data-full-src="/assets/images/optimized/gallery/4-960.jpg" width="1264" height="848" alt="Работа по восстановлению салона" loading="lazy" decoding="async" onerror="this.src='https://via.placeholder.com/800x600/1b1d21/f5f1e8?text=Restoration';"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-strip">
+                    <div class="quick-card">
+                        <i class="fas fa-star"></i>
+                        <strong>Без лишних услуг</strong>
+                        <span>Подскажем только то, что действительно даст заметный результат.</span>
+                    </div>
+                    <div class="quick-card">
+                        <i class="fas fa-shield-heart"></i>
+                        <strong>Бережно к автомобилю</strong>
+                        <span>Аккуратно работаем с кузовом, кожей, пластиком и текстилем.</span>
+                    </div>
+                    <div class="quick-card">
+                        <i class="fas fa-clock"></i>
+                        <strong>Удобная запись</strong>
+                        <span>Можно записаться через форму, WhatsApp, Telegram или по телефону.</span>
+                    </div>
+                    <div class="quick-card">
+                        <i class="fas fa-location-dot"></i>
+                        <strong>Легко найти</strong>
+                        <span>Построите маршрут в пару нажатий и приедете без поисков.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="eyebrow">Популярные услуги</div>
+                    <h2>Выберите то, что нужно именно вашему автомобилю</h2>
+                    <p>Если салон устал, кузов потерял глубину цвета или хочется просто вернуть машине ухоженный вид, здесь есть самые частые решения, с которыми к нам приезжают.</p>
+                </div>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-spray-can"></i></div>
+                        <h3>Полировка кузова</h3>
+                        <p>Если кузов потускнел и появились мелкие царапины, полировка вернёт блеск, глубину цвета и более свежий внешний вид.</p>
+                        <div class="service-meta">
+                            <div class="service-price">от 7 000 ₽</div>
+                        </div>
+                        <a class="btn btn-primary" href="/polirovka-avtomobilya-moskva/">Подробнее о полировке</a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-soap"></i></div>
+                        <h3>Химчистка салона</h3>
+                        <p>Подходит, когда хочется снова сесть в чистый, свежий салон без въевшейся пыли, пятен и неприятных запахов.</p>
+                        <div class="service-meta">
+                            <div class="service-price">от 6 000 ₽</div>
+                            <span class="pill">Сиденья, потолок, багажник</span>
+                            <span class="pill">Оценка по фото до приезда</span>
+                        </div>
+                        <a class="btn btn-primary" href="/himchistka-salona-avtomobilya-moskva/">Подробнее о химчистке</a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-gem"></i></div>
+                        <h3>Керамика и защита</h3>
+                        <p>Для тех, кто хочет усилить блеск кузова, упростить уход и дольше сохранять ощущение только что ухоженного автомобиля.</p>
+                        <div class="service-meta">
+                            <div class="service-price">от 25 000 ₽</div>
+                        </div>
+                        <a class="btn btn-primary" href="/appointment">Записаться на керамику</a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-paint-roller"></i></div>
+                        <h3>Покраска и локальный ремонт</h3>
+                        <p>Когда нужно убрать заметные дефекты и вернуть детали аккуратный внешний вид без ощущения “машина уставшая”.</p>
+                        <div class="service-meta">
+                            <div class="service-price">от 6 000 ₽</div>
+                        </div>
+                        <a class="btn btn-primary" href="/lokalnaya-pokraska-avto-moskva/">Локальная покраска</a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-couch"></i></div>
+                        <h3>Восстановление салона</h3>
+                        <p>Если руль, сиденья или кожа потеряли вид, восстановим детали так, чтобы интерьер снова радовал каждый день.</p>
+                        <div class="service-meta">
+                            <div class="service-price">от 4 000 ₽</div>
+                        </div>
+                        <a class="btn btn-primary" href="/appointment">Записаться на реставрацию</a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-car-side"></i></div>
+                        <h3>Полировка стекла и фар</h3>
+                        <p>Помогает освежить внешний вид машины и сделать стекло или фары визуально чище и аккуратнее.</p>
+                        <div class="service-meta">
+                            <div class="service-price">от 3 000 ₽</div>
+                        </div>
+                        <a class="btn btn-primary" href="/appointment">Записаться на полировку</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="highlight">
+                    <div class="highlight-card">
+                        <img class="progressive-image" src="/assets/images/optimized/logo-480.png" data-full-src="/assets/images/optimized/logo-960.png" width="1376" height="768" alt="LuxAutoSpa studio" loading="lazy" decoding="async" onerror="this.src='https://via.placeholder.com/1200x1400/1b1d21/f5f1e8?text=LuxAutoSpa';">
+                    </div>
+                    <div class="quote-card">
+                        <div>
+                            <div class="eyebrow">Почему к нам удобно обратиться</div>
+                            <h3>Вам не нужно разбираться в сложных терминах, чтобы привести машину в порядок</h3>
+                        </div>
+                        <ul class="quote-list">
+                            <li><i class="fas fa-check"></i><span>Подскажем, какая услуга подойдёт именно вашему автомобилю и не будем перегружать лишним.</span></li>
+                            <li><i class="fas fa-check"></i><span>Можно быстро записаться через удобную форму, а можно написать в мессенджер, если так привычнее.</span></li>
+                            <li><i class="fas fa-check"></i><span>Адрес, телефон, отзывы и маршрут находятся рядом, чтобы вы не тратили время на поиски.</span></li>
+                            <li><i class="fas fa-check"></i><span>Наша цель простая: чтобы после визита вам снова было приятно смотреть на свой автомобиль и садиться в него.</span></li>
+                        </ul>
+                        <div class="hero-actions">
+                            <a class="btn btn-primary" href="/appointment">
+                                <i class="fas fa-calendar-check"></i>
+                                Оставить заявку
+                            </a>
+                            <a class="btn btn-secondary" href="https://t.me/luxautospa" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-telegram"></i>
+                                Написать в Telegram
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="eyebrow">Почему выбирают LuxAutoSpa</div>
+                    <h2>Четыре причины записаться уже сегодня</h2>
+                </div>
+                <div class="proof-grid">
+                    <article class="proof-card">
+                        <strong>Результат виден сразу</strong>
+                        <p>Мы работаем на заметное визуальное обновление: чище, свежее, аккуратнее и приятнее каждый день.</p>
+                    </article>
+                    <article class="proof-card">
+                        <strong>Понятные цены</strong>
+                        <p>Вы сразу видите порядок стоимости и понимаете, с чего можно начать без неприятных сюрпризов.</p>
+                    </article>
+                    <article class="proof-card">
+                        <strong>Быстрая связь</strong>
+                        <p>Записаться можно так, как удобно именно вам: через форму, мессенджер, звонок или маршрут до студии.</p>
+                    </article>
+                    <article class="proof-card">
+                        <strong>Комфортный сервис</strong>
+                        <p>Всё сделано так, чтобы вы быстро разобрались, выбрали услугу и спокойно записались без лишних вопросов.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="eyebrow">Как всё проходит</div>
+                    <h2>От первого клика до вашего приезда в студию</h2>
+                </div>
+                <div class="steps-grid">
+                    <article class="step-card">
+                        <div class="step-number">01</div>
+                        <h3>Оставляете заявку</h3>
+                        <p>Выбираете удобный способ: форма записи, WhatsApp, Telegram или звонок.</p>
+                    </article>
+                    <article class="step-card">
+                        <div class="step-number">02</div>
+                        <h3>Получаете консультацию</h3>
+                        <p>Мы уточняем задачу, подсказываем подходящую услугу и отвечаем на вопросы.</p>
+                    </article>
+                    <article class="step-card">
+                        <div class="step-number">03</div>
+                        <h3>Выбираете время</h3>
+                        <p>Согласуем дату и время, которые действительно удобны именно вам.</p>
+                    </article>
+                    <article class="step-card">
+                        <div class="step-number">04</div>
+                        <h3>Приезжаете за результатом</h3>
+                        <p>Забираете автомобиль в состоянии, которое приятно видеть и приятно рекомендовать.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="eyebrow">Отзывы клиентов</div>
+                    <h2>Люди возвращаются, когда сервис и результат совпадают с ожиданиями</h2>
+                </div>
+                <div class="reviews-grid">
+                    <article class="review-card">
+                        <div class="review-stars"><i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i></div>
+                        <p>Отдавал машину на химчистку салона. Всё сделали очень аккуратно, внутри стало реально свежо, чисто и приятно. Общение спокойное, по делу и без навязывания.</p>
+                        <div class="review-author">
+                            <strong>Иван Лебедев</strong>
+                            <span>Яндекс Карты</span>
+                        </div>
+                    </article>
+                    <article class="review-card">
+                        <div class="review-stars"><i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i></div>
+                        <p>Записался на перешив руля. Всё показали, объяснили и сделали в адекватный срок. После установки руль выглядел заметно свежее, качество понравилось.</p>
+                        <div class="review-author">
+                            <strong>Алексей Рябов</strong>
+                            <span>Яндекс Карты</span>
+                        </div>
+                    </article>
+                    <article class="review-card">
+                        <div class="review-stars"><i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i></div>
+                        <p>Делал химчистку светлого салона и восстановление части сиденья. Подобрали цвет аккуратно, салон почистили очень хорошо, машина внутри как будто моложе стала.</p>
+                        <div class="review-author">
+                            <strong>Дмитрий</strong>
+                            <span>Яндекс Карты</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="cta-band">
+                    <div>
+                        <h3>Если хотите привести автомобиль в порядок, начните с удобной записи</h3>
+                        <p>Оставьте заявку, напишите нам или сразу постройте маршрут. Мы поможем выбрать услугу и подскажем оптимальный следующий шаг.</p>
+                    </div>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="/appointment">
+                            <i class="fas fa-calendar-check"></i>
+                            Записаться сейчас
+                        </a>
+                        <a class="btn btn-secondary" href="https://yandex.ru/maps/?ll=37.743638%2C55.588394&rtd=0&rtext=~55.588394%2C37.743638&rtt=auto&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D214010422076&start_navigation=true&z=14&from=mapframe" target="_blank" rel="noopener noreferrer">
+                            <i class="fas fa-route"></i>
+                            Построить маршрут
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contacts">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="eyebrow">Контакты и запись</div>
+                    <h2>Выберите удобный способ связаться с нами</h2>
+                    <p>Можно сразу записаться, написать в мессенджер, позвонить или открыть маршрут до студии.</p>
+                </div>
+                <div class="contacts-grid">
+                    <div class="contact-card">
+                        <h3>LuxAutoSpa</h3>
+                        <div class="contact-list">
+                            <div class="contact-item">
+                                <i class="fas fa-location-dot"></i>
+                                <span>Каширское шоссе, 23-й километр, вл1с2, посёлок Совхоза имени Ленина</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <span><a href="tel:+79636941515">+7 (963) 694-15-15</a></span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="far fa-clock"></i>
+                                <span>Ежедневно с 10:00 до 20:00</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-star"></i>
+                                <span>4.9 на Яндекс Картах, 187 отзывов и удобная связь без ожидания</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-actions">
+                            <a class="btn btn-primary" href="/appointment">
+                                <i class="fas fa-calendar-check"></i>
+                                Открыть запись
+                            </a>
+                            <a class="btn btn-whatsapp" href="https://wa.me/79636941515?text=Здравствуйте!%20Хочу%20записаться%20в%20LuxAutoSpa" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-whatsapp"></i>
+                                Написать в WhatsApp
+                            </a>
+                            <a class="btn btn-secondary" href="https://t.me/luxautospa" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-telegram"></i>
+                                Telegram
+                            </a>
+                            <a class="btn btn-secondary" href="tel:+79636941515">
+                                <i class="fas fa-phone"></i>
+                                Позвонить
+                            </a>
+                            <a class="btn btn-secondary" href="https://yandex.ru/maps/?ll=37.743638%2C55.588394&rtd=0&rtext=~55.588394%2C37.743638&rtt=auto&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D214010422076&start_navigation=true&z=14&from=mapframe" target="_blank" rel="noopener noreferrer">
+                                <i class="fas fa-route"></i>
+                                Построить маршрут
+                            </a>
+                        </div>
+
+                        <div class="lead-card">
+                            <strong>Быстрый переход к записи</strong>
+                            <p style="margin-top: 8px; color: var(--muted);">Оставьте имя и телефон, а мы сразу перенесём вас на страницу полной записи, где можно выбрать услугу, дату и удобное время.</p>
+                            <form id="callbackForm">
+                                <input class="field" type="text" name="name" placeholder="Ваше имя">
+                                <input class="field" type="tel" name="phone" placeholder="Телефон">
+                                <button class="btn btn-primary" type="submit">Перейти к форме</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="contact-map">
+                        <iframe src="https://yandex.ru/map-widget/v1/?ll=37.744724%2C55.588347&mode=search&oid=214010422076&ol=biz&z=18.97" loading="lazy" allowfullscreen title="Карта LuxAutoSpa"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-row">
+                <span>© <span id="year"></span> LuxAutoSpa. Детейлинг, химчистка, полировка и восстановление салона.</span>
+                <div class="footer-links">
+                    <a href="/appointment">Записаться</a>
+                    <a href="https://yandex.ru/maps/?ll=37.743638%2C55.588394&rtd=0&rtext=~55.588394%2C37.743638&rtt=auto&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D214010422076&start_navigation=true&z=14&from=mapframe" target="_blank" rel="noopener noreferrer">Построить маршрут</a>
+                    <a href="https://t.me/luxautospa" target="_blank" rel="noopener noreferrer">Telegram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="floating-cta" aria-label="Быстрые действия">
+        <a class="wa" href="https://wa.me/79636941515?text=Здравствуйте!%20Интересует%20детейлинг" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a class="call" href="tel:+79636941515" aria-label="Позвонить">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
+    <div class="mobile-bar">
+        <a class="btn btn-secondary" href="tel:+79636941515">
+            <i class="fas fa-phone"></i>
+            Позвонить
+        </a>
+        <a class="btn btn-primary" href="/appointment">
+            <i class="fas fa-calendar-check"></i>
+            Записаться
+        </a>
+    </div>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        const callbackForm = document.getElementById("callbackForm");
+        if (callbackForm) {
+            callbackForm.addEventListener("submit", function (event) {
+                event.preventDefault();
+                const name = callbackForm.elements.name.value.trim();
+                const phone = callbackForm.elements.phone.value.trim();
+                const params = new URLSearchParams();
+                if (name) params.set("name", name);
+                if (phone) params.set("phone", phone);
+                window.location.href = "/appointment/" + (params.toString() ? "?" + params.toString() : "");
+            });
+        }
+
+        const progressiveImages = document.querySelectorAll("img[data-full-src]");
+        const loadProgressiveImage = function (image) {
+            if (!image || image.dataset.loaded === "true") {
+                return;
+            }
+
+            const fullSrc = image.dataset.fullSrc;
+            const preloader = new Image();
+            preloader.decoding = "async";
+            preloader.src = fullSrc;
+            preloader.onload = function () {
+                image.src = fullSrc;
+                image.dataset.loaded = "true";
+            };
+            preloader.onerror = function () {
+                image.src = fullSrc;
+                image.dataset.loaded = "true";
+            };
+        };
+
+        if ("IntersectionObserver" in window) {
+            const progressiveObserver = new IntersectionObserver(function (entries, observer) {
+                entries.forEach(function (entry) {
+                    if (!entry.isIntersecting) {
+                        return;
+                    }
+
+                    loadProgressiveImage(entry.target);
+                    observer.unobserve(entry.target);
+                });
+            }, { rootMargin: "200px 0px" });
+
+            progressiveImages.forEach(function (image) {
+                progressiveObserver.observe(image);
+            });
+        } else {
+            progressiveImages.forEach(loadProgressiveImage);
+        }
+    </script>
+</body>
+</html>
