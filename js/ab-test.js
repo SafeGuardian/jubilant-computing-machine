@@ -74,9 +74,17 @@
         var isNewAppt = path === "/appointment" || path === "/appointment/" || path === "/appointment/index.html";
         var isOldAppt = path === "/v-old/appointment" || path === "/v-old/appointment/" || path === "/v-old/appointment/index.html";
 
+        var newOnlyHashes = { "#works": true, "#reviews": true, "#faq": true, "#quick-form": true };
+        var currentHash = (window.location.hash || "").toLowerCase();
+
         if (variant === "old" && isNewHome) {
-            window.location.replace("/v-old/" + suffix);
-            return;
+            if (newOnlyHashes[currentHash]) {
+                variant = "new";
+                window.LUX_AB.variant = "new";
+            } else {
+                window.location.replace("/v-old/" + suffix);
+                return;
+            }
         }
         if (variant === "old" && isNewAppt) {
             window.location.replace("/v-old/appointment/" + suffix);
