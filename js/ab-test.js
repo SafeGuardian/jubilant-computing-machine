@@ -80,6 +80,7 @@
         if (variant === "old" && isNewHome) {
             if (newOnlyHashes[currentHash]) {
                 variant = "new";
+                saveVariant("new");
                 window.LUX_AB.variant = "new";
             } else {
                 window.location.replace("/v-old/" + suffix);
